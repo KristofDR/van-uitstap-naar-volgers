@@ -1,7 +1,7 @@
 # Beste twintig
-€[bedrag] voor [gerecht]. Oké, we zullen zien.
+€[bedrag] voor [gerecht]. Ik heb twee keer gekeken.
 Ik liet de ober kiezen. Hij lachte.
-Van buiten zou je hier nooit binnengaan.
+Ik liep hier twee jaar voorbij. Elke dag.
 Zes tafels, geen website, en ze zitten altijd vol.
 De tafel naast ons bestelde beter.
 Dit kostte minder dan mijn parking.
@@ -12,18 +12,16 @@ Mijn beste vriend schoot mij in de rug. We zaten in hetzelfde team.
 Ik moest een uur zwijgen. Ik haalde elf minuten.
 Vier graden. Vrijwillig.
 Zij vindt dit een negen. Ik een vier.
-Ik nam mijn vader mee. Hij vindt alles te duur.
+Mijn buurvrouw van 81 koos het restaurant.
 [Naam] stuurde mij hierheen. Bedankt, [naam].
 Jullie zeiden dat ik ongelijk had. Ik ben teruggegaan.
 Mijn nummer één is gevallen.
-Het was goed. Ik ben het morgen vergeten.
+Drie keer nee gezegd. Toen proefde ik.
 Ik wou dit zo graag goed vinden.
-Ze bracht toch twee menukaarten.
+De ober vroeg of ik zeker was. Ik zei ja.
 # Restaurant
 Er staat één gerecht op de kaart. Eén.
 De chef kwam vragen waarom ik niet at. Ik was aan het filmen.
-Dit staat niet op de kaart. Je moet het durven vragen.
-Ze vroegen of ik zeker was. Dat was het moment om nee te zeggen.
 Ik heb [aantal] minuten gewacht op dit bord.
 Mijn soep kwam met een gebruiksaanwijzing.
 Dit is de kleinste portie die ik ooit betaald heb.
@@ -34,7 +32,7 @@ Volgens Google de beste [gerecht] van [stad]. Ik ga het na.
 Hier eten de koks van [stad] op hun vrije dag.
 Ik bestelde wat ik niet kon uitspreken.
 Hij zei “een beetje pikant”. Hij loog.
-Mijn bord was op voor mijn vriend zijn foto had.
+Mijn bord was leeg voordat mijn vriend zijn foto had.
 Ze doen hier één ding, en ze doen het de hele dag.
 De frieten zijn beter dan het hoofdgerecht. Dat is een probleem.
 Ik heb de rekening twee keer nageteld.
@@ -65,7 +63,7 @@ Wij hebben een middag doorgebracht op een markt. Totale schade: €[bedrag].
 Alles wat we vandaag deden, was gratis. Behalve de taart.
 De koffie kost hier nog €[bedrag]. Ik zeg niet waar. Of toch.
 Eén keer per maand is dit museum gratis. Vandaag dus.
-Ik daagde mezelf uit: een date voor tien euro.
+Tien euro, twee personen, één avond.
 Mijn budget was op om elf uur ’s ochtends.
 Een picknick met alleen dingen onder de twee euro.
 Wij waren de enigen. Op een zondag. Hoe dan?
@@ -84,12 +82,9 @@ Er rijdt hier maar één bus terug. Die heb ik gezien. Van achteren.
 Drie uur gewandeld voor dit uitzicht. Er was mist.
 De kamer kostte €[bedrag]. Er was een reden.
 Ik vroeg een local waar hij eet. Hij nam mij mee.
-Mijn koffer is in [stad]. Ik niet.
-Ik kwam hier voor één nacht.
 # Activiteit
 Ik heb getekend dat het mijn eigen schuld is.
 Ze vroegen of iemand hoogtevrees had. Niemand stak zijn hand op. Fout.
-We begonnen als vrienden.
 Dit zag er op de website veel trager uit.
 De begeleider zei: “Dat heb ik nog nooit iemand zien doen.”
 Ik was de slechtste van de groep. Ik ga volgende maand terug.
@@ -103,13 +98,10 @@ De winnaar is [leeftijd] jaar. Ik zeg het maar.
 Ik dacht dat ik fit was tot vanmiddag.
 Alles begon goed, tot ze het licht uitdeden.
 Ik had de instructies moeten lezen in plaats van ze te filmen.
-Een vrijgezellenfeest zonder kater. Dit was het plan.
 Ik zit vast. Letterlijk.
 Je hebt hier geen talent voor nodig. Gelukkig.
-Kijk naar mijn gezicht op seconde vier.
 Ik heb voor dit een halve dag verlof genomen.
 De eerste keer val je. De tweede keer ook.
-Regent het zaterdag in [stad]? Hier word je toch al nat.
 Wij hebben een uur gezocht naar iets wat op tafel lag.
 Ik betaal om opgejaagd te worden.
 Drie dingen die niemand je zegt voor je eerste keer [activiteit].
@@ -130,7 +122,7 @@ Dit is de eerste keer dat ik betaal om niets te doen.
 Mijn schouders zitten normaal tegen mijn oren.
 Ik durfde dit bijna niet te vragen.
 Er hangt een bordje “stilte”. Er is een groep van zes binnengekomen.
-Een massage van €[bedrag] en een van €[bedrag]. Ik deed ze allebei.
+Eén massage van €[bedrag], één van €[bedrag]. Ik deed ze allebei.
 Na de derde sauna wist ik mijn eigen postcode niet meer.
 Ze zei “adem uit”. Dat had ik blijkbaar een week niet gedaan.
 Hier mag alles, behalve haast.
@@ -162,7 +154,6 @@ De kinderen mochten kiezen. Dat was een strategische fout.
 We hebben afgesproken dat we eerlijk zijn. Dat duurde één gang.
 Ze kent mij twintig jaar en wist dit nog niet.
 Mijn schoonouders gaven een score. Ik mag die niet tonen.
-Hij filmt normaal nooit. Je gaat het zien.
 # Vervolg en reacties
 Dit is de plek die [aantal] mensen mij stuurden.
 Iemand schreef: “Dat durf jij niet.”
@@ -171,7 +162,6 @@ Jullie hebben gestemd. Ik ben niet blij.
 Ik beloofde dit te doen bij duizend volgers. Dat was dom.
 De zaak heeft mijn video gezien.
 Ik had een fout gemaakt in mijn vorige video. Dit klopt wel.
-Deel twee, want jullie lieten mij niet met rust.
 “Je hebt het verkeerde besteld,” schreef iemand. Dus.
 Dezelfde plek, een jaar later.
 Eén reactie bleef in mijn hoofd zitten.
@@ -211,29 +201,34 @@ Het mooiste aan deze plek is de terugweg.
 Ik zou het opnieuw doen, maar anders.
 Ik geef dit een zeven, en dat bedoel ik goed.
 # Zonder gezicht of stem
+Er was voor twee gedekt.
+Ik las drie keer dezelfde kaart.
+Ik heb geoefend op de bestelling. Toen was het op.
+Ik koos de tafel naast het stopcontact. Uiteraard.
+Drie minuten te vroeg. Dus ik wandelde nog een blokje.
+Ze vroeg of er nog iemand kwam.
 €[bedrag]. Mijn grens was €[bedrag].
 Ik zeg niets. Luister.
-Wacht op de korst.
+Vijf minuten doen alsof ik de kaart lees.
 Dit hoor je om [uur] in [stad].
 Ze kennen hier mijn bestelling. Dat is geen goed teken.
 Stap 1: niet naar de prijs kijken.
 Hij verstond mij niet. Ik kreeg iets beters.
 Nog [aantal] mensen voor mij.
-Tafel voor één. Beste beslissing van de week.
+Eén bord, één stoel, geen haast.
 Ik kwam voor vijf minuten.
 Volgorde: ruiken, twijfelen, bestellen.
 Niemand praat hier. Daarom kom ik.
 Kijk niet naar het bord. Kijk naar zijn gezicht.
-Als je dit herkent, weet je waar ik zit.
 Ik deed alsof ik een bericht kreeg.
 De stoel tegenover mij bleef leeg. Eindelijk.
 Regel: ik mag pas bestellen als ik de geur herken.
 Vandaag: alleen. Budget: €[bedrag].
-Het licht hier is om [uur] het mooist.
+De koffie is €[bedrag]. De wifi is het echte menu.
 Niet op de kaart. Wel op tafel.
 Ik heb hier een uur gezeten. Niemand vroeg iets.
-Deze deur stond vorig jaar nog niet open.
-Kijk naar de handen van de man links.
-Eén ding op deze foto klopt niet meer.
+Ik zei “jij ook” tegen de ober. Hij wenste mij smakelijk.
+Er wordt hier nog met een belletje besteld.
+Ik at sneller omdat niemand keek.
 Ik schrijf op wat ik hoor.
 Bestellen zonder te praten. Poging 1.

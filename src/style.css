@@ -257,6 +257,7 @@ details>:last-child{margin-bottom:1.2rem}
 .route a{color:var(--blauw-diep)}
 .route p:last-child{margin-bottom:0}
 .js .route{display:none}.js .route.aan{display:block}
+#plan .route{padding:1rem 1.2rem}
 .bronnen{margin-top:2.2rem}
 .bronnen summary{font-weight:400}
 main details+.kijk,main .kijk+.kijk{margin-top:1rem}
@@ -352,3 +353,67 @@ input[type=date]{display:block;width:100%;margin-top:.35rem;font:400 1.08rem/1.4
 .week h2,.week h3{font-family:var(--kop);font-weight:800;font-size:1.6rem;line-height:1.05;color:var(--blauw);margin:.8rem 0 .2rem}
 .lat{margin:1.2rem 0;border-top:1px solid var(--blauw-diep)!important}
 .lat .tabel{margin:.2rem 0 0}
+
+/* fragmenten */
+.kijk{display:block;max-width:72ch;margin:1.4rem 0;background:#fff;color:var(--inkt)}
+.kijk+.kijk{margin-top:.8rem}
+.kijk .meta{margin:.15rem 0 .5rem}
+.kijk .speel{display:flex;gap:.8rem;align-items:center;font-weight:700;line-height:1.3;color:var(--blauw-diep)}
+.kijk .speel svg{width:2.4rem;height:2.4rem;flex:none}
+.kijk .speel:hover svg{color:var(--rood)}
+.toon{display:inline-flex;gap:.35rem;align-items:center;font-weight:700;white-space:nowrap;border:1.5px solid var(--blauw);border-radius:4px;padding:.2rem .6rem .2rem .35rem;text-decoration:none;min-height:36px;margin:.15rem 0;background:#fff;color:var(--blauw-diep)}
+.toon svg{width:1.35rem;height:1.35rem}
+.toon:hover,.toon[aria-expanded=true]{background:var(--blauw-diep);color:#fff}
+.scherm-yt{margin:1rem 0;max-width:44rem}
+.scherm-yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:var(--inkt)}
+.scherm-yt.staand{max-width:20rem}.scherm-yt.staand iframe{aspect-ratio:9/16}
+.scherm-yt .knoppen{margin:.7rem 0 0}
+@media print{.scherm-yt{display:none!important}}
+
+#bonform.drie label:not(.mini),#bonform.drie .achteraf{display:none}
+.scan .cijf{display:grid;gap:.4rem 1.2rem;margin-top:.7rem;font-size:.95rem}
+@media (min-width:640px){.scan .cijf{grid-template-columns:1fr 1fr}}
+.kijk .nl summary{font-size:1rem}
+@media (max-width:640px){.vb .stapel tbody th,.stapel th,.stapel td{white-space:normal;min-width:0}.stapel,.stapel tbody{display:block;width:100%}}
+.scan .cijfers-erbij{border:0;margin:.4rem 0 0}.scan .cijfers-erbij summary{font-size:1rem;padding:.3rem 0}
+
+.deel.weg,[hidden].weg-nota{display:none!important}
+.weg-nota{border:1.5px solid var(--lijn);padding:1rem 1.2rem;margin:2rem 0 1rem;max-width:68ch}
+.weg-nota p{margin-top:0}
+.punten{padding-left:1.35rem}.punten li{margin-bottom:.8rem}
+.punten label{display:grid;gap:.3rem;font-weight:400}
+@media (min-width:640px){.punten label{grid-template-columns:1fr 9rem;align-items:center;gap:1rem}}
+.tijdbeeld{width:100%;max-width:34rem;height:auto}
+.loopt{margin:.5rem 0 0}
+li>ol{margin:.5rem 0;padding-left:1.3rem;list-style:lower-alpha}
+s{color:#474c74}
+figure.montage:has(.tijdbeeld){display:block}
+.zone svg.tijdbeeld{width:100%;max-width:38rem;max-height:none}
+
+/* Oefening en taak van vandaag */
+#film{display:block;max-width:100%;margin:.7rem 0;font:inherit}
+#film::file-selector-button{background:white;border:2px solid var(--blauw);border-radius:4px;padding:.6rem;font:inherit;color:var(--blauw-diep);cursor:pointer}
+#filmstatus{font-size:1rem}
+.kader{display:grid;background:var(--inkt);margin:1rem 0;isolation:isolate}
+.kader>*{grid-area:1/1}
+.kader video{width:100%;height:min(50vh,28rem);object-fit:contain}
+#titelbeeld{z-index:1;align-self:center;justify-self:center;max-width:min(90%,23vh);font-weight:700;color:white;background:#101029dd;text-align:center;padding:.3rem;line-height:1.15;overflow-wrap:anywhere;pointer-events:none}
+#schuif{display:block;width:100%;margin:.4rem 0;min-height:36px}
+.opties details{background:var(--veld);border:0;margin:.5rem 0;padding:.85rem 1rem}
+.opties{margin-bottom:1.2rem}
+.opties details[open]{background:var(--geel-licht)}
+#proeven h2{margin-top:1.3rem}
+#vandaag h2,.nu-taak h2{margin-top:0}
+.nu-taak{border:1.5px solid var(--blauw);padding:1rem 1.3rem;background:var(--veld);margin:1.5rem 0;max-width:68ch}
+.nu-taak .knoppen{margin:.8rem 0 0}
+.nu-taak .meta{font-weight:bold;letter-spacing:.03em}
+.nu-taak p{margin-bottom:.4rem}
+.nu-taak progress{width:100%;height:.65rem;display:block;margin:.7rem 0}
+@media print{#film,#montage,.nu-taak,#proefkeuze{display:none!important}}
+
+.ijk{border-top:1.5px solid var(--blauw-diep);padding:.9rem 0}
+.ijk p:first-child{margin-top:0}
+
+.vel a.knop:not(.licht),.nu-taak a.knop:not(.licht){color:#fff}
+
+.nav li[hidden]{display:none}

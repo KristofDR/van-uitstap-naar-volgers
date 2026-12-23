@@ -31,12 +31,12 @@ def lijst(r): return f'<g {L}><rect x="22" y="80" width="136" height="150" rx="4
 kaart=f'<g {L}><rect x="42" y="80" width="96" height="140" rx="4" fill="{W}"/><path d="M58 108h64M58 128h50M58 148h64M58 168h44M58 188h58"/></g>'
 damp=f'<path d="M66 140q-10-14 0-28t0-28M92 134q-10-14 0-28t0-28M118 140q-10-14 0-28t0-28" {L} opacity=".6"/>'
 STERK=[(3,sc(tafel+bord(90,226,66)+damp+vork(120,96),G),'€19 voor lasagne, Mechelen','“€19 voor lasagne. Oké, we zullen zien.”','Er gebeurt meteen iets. Je kent het onderwerp, de prijs, de stad en haar twijfel. Eén vraag blijft open: is ze het waard?'),
-(5,sc(lijst([('1. Frituur Rita',W),('2. Ramenbar',W),('3. De Klok',W),('4. ?',G)]),R),'Te kloppen: een frituur','“Op mijn bord staat een frituur op één. Dit moet dus goed zijn.”','De inzet: er valt iets te winnen. Naam en adres staan in het bijschrift. Wie nieuw is, ziet meteen dat dit een reeks is.'),
+(5,sc(lijst([('1. Rita, €12',W),('2. De Klok',W),('3. Nonna',W),('4. ?',G)]),R),'Te kloppen: Rita','“Op mijn krijtbord staat de lasagne van Rita al een jaar op één. Die kost twaalf euro.”','De inzet: er valt iets te winnen. Wie nieuw is, ziet meteen dat dit een reeks is.'),
 (6,sc(tafel+f'<g transform="translate(90 226) scale(1.7) translate(-90 -226)">{bord(90,226,62)}</g>',R),'Luister','(alleen het kraken van de korst)','Eén keer niets zeggen. Het echte geluid doet meer dan het woord “krokant”.'),
-(6,sc(hoofd(90,140,50,'stil'),W),'…','“Oké. Ik snap die wachtlijst.”','Eerst de reactie, dan pas de mening. Ze zegt niet “lekker”, je ziet het.'),
-(8,sc(f'<path d="M0 90H180V320H0z" fill="{W}"/>'+pizza,G),'Zijn bord: €12','“Maar toen proefde ik de pizza van Tom.”','De wending, met het woord “maar”. Wie wou doorscrollen, blijft nu.'),
-(6,sc(lijst([('1. Frituur Rita',W),('2. Pizza (Tom)',G),('3. Ramenbar',W),('4. Lasagne',R)]),W),'Pizza 9 · Lasagne 8','“Lasagne: acht. Pizza: negen. Ik heb dus het verkeerde besteld.”','Een oordeel waar je het mee oneens kan zijn. En de ranglijst verandert, dus wil je de volgende zien.'),
-(4,sc(gevel+hoofd(132,206,22,'lach'),R),'Jouw beste onder €15?','“Zou ik teruggaan? Ja. Voor zíjn bord. Wat is jouw beste onder de vijftien euro?”','Eén vraag die je in drie woorden beantwoordt. De kijker wordt de volgende aflevering.')]
+(6,sc(hoofd(90,140,50,'stil'),W),'…','“Oké. Sorry, Rita.”','Eerst de reactie, dan pas de mening. Ze zegt niet “lekker”, je ziet het.'),
+(8,sc(f'<path d="M0 230H180V320H0z" fill="{W}"/><path d="M0 230H180" stroke="{B}" stroke-width="3"/><g {L}><path d="M58 88q-14-34 16-34 16-18 32 0 30 0 16 34z" fill="{W}"/></g>'+hoofd(90,130,40,'lach',R),G),'De kok','“Maar toen kwam de kok uit de keuken. Het was de broer van Rita.”','De wending, met het woord “maar”. Wie wou doorscrollen, blijft nu.'),
+(6,sc(lijst([('1. Rita, €12',G),('1. Haar broer, €19',G),('2. De Klok',W),('3. Nonna',W)]),W),'Zelfde recept','“Zelfde recept van dezelfde oma. Alleen zeven euro duurder. Rita weet nog van niets.”','Het bord verandert, en er is iets om door te sturen: iedereen kent wel een Rita.'),
+(4,sc(gevel+hoofd(132,206,22,'lach'),R),'Wie maakt jouw beste?','“Ga ik terug? Ja. Naar Rita. Wie maakt jouw beste lasagne?”','Eén vraag die je in drie woorden beantwoordt. De kijker wordt de volgende aflevering.')]
 ZWAK=[(5,sc(gevel,R),'Vlog 12','“Hey allemaal, vandaag zijn we nog eens gaan eten.”','Vijf seconden weg en je weet nog niets. Veel kijkers zijn al verder.'),
 (6,sc(kaart,G),'','“Het is hier heel gezellig, echt een aanrader.”','Het oordeel komt vóór het bewijs. Waarom zou je nu nog kijken?'),
 (7,sc(tafel+bord(90,226,60),R),'','“Ik nam de lasagne en Tom nam de pizza.”','En toen, en toen. Het bord staat stil en er staat niets op het spel.'),
@@ -50,3 +50,26 @@ def speler():
             o+=f'<li data-d="{d}"><div class="frame">{s}'+(f'<b>{txt}</b>' if txt else '')+f'<span>{stem}</span></div><div class="uitleg"><p class="s">{t}–{t+d} s</p><p class="stem">{stem}</p><p>{w}</p></div></li>'; t+=d
         o+='</ol>'
     return o+'<div class="bediening js-only"><div class="balkje" aria-hidden="true"></div><div class="knoppen"><button type="button" class="knop" id="sp-speel">Speel af</button><button type="button" class="knop licht" id="sp-terug">Vorige</button><button type="button" class="knop licht" id="sp-verder">Volgende</button></div></div></div>'
+
+def _tl():
+    X=78; o=''; ty=lambda x,y,t,w=400,a='start',c=I:f'<text x="{x}" y="{y}" font-family="Sofia Sans,sans-serif" font-weight="{w}" font-size="13" fill="{c}" text-anchor="{a}">{t}</text>'
+    K=[G,W,R,W,G]
+    def rij(y,br,h=26):
+        x=X;u=''
+        for i,b in enumerate(br): u+=f'<rect x="{x}" y="{y}" width="{b-2}" height="{h}" rx="3" fill="{K[i]}" stroke="{B}" stroke-width="2"/>'+ty(x+b/2-1,y+18,str(i+1),700,'middle'); x+=b
+        return u
+    def stem(y,br):
+        x=X;u=''
+        for i,b in enumerate(br): u+=f'<rect x="{x}" y="{y}" width="{b-6}" height="16" rx="3" fill="{B}"/>'+ty(x+b/2-3,y+12.5,f'zin {i+1}',400,'middle',W); x+=b
+        return u
+    v=[46,60,66,66,56]
+    o+=ty(0,22,'Stap 1',700)+rij(6,[64]*5)
+    o+=ty(0,72,'Stap 2',700)+rij(56,[56,62,68,68,58])
+    o+=ty(0,122,'Stap 3',700)+rij(106,[56,62,68,68,58])+stem(136,v)
+    o+=ty(0,184,'Stap 4',700)+rij(168,v)+stem(198,v)
+    o+=ty(0,246,'Stap 6, 7',700)+rij(230,v)+stem(260,v)+f'<rect x="{X}" y="282" width="44" height="16" rx="3" fill="{G}" stroke="{B}" stroke-width="2"/>'+ty(X+22,294.5,'tekst',400,'middle')+f'<rect x="{X}" y="304" width="292" height="16" rx="3" fill="{W}" stroke="{B}" stroke-width="2" stroke-dasharray="20 3"/>'+ty(X+146,316.5,'ondertitels',400,'middle')
+    x=X
+    for b in v[:-1]:
+        x+=b; o+=f'<path d="M{x-2} 164V220" stroke="#c8102e" stroke-width="1.5" stroke-dasharray="3 3"/>'
+    return svg('0 0 402 326',o,'Vijf tekeningen van je tijdlijn onder elkaar. Na stap 1 staan er vijf even lange filmpjes. Na stap 2 zijn ze korter. Na stap 3 ligt je stem eronder, maar de filmpjes eindigen op andere plaatsen dan je zinnen. Na stap 4 eindigt elk filmpje precies waar een zin eindigt. Na stap 7 komen er tekst en ondertitels bij.',' class="tijdbeeld"')
+TIJDBEELD=_tl()

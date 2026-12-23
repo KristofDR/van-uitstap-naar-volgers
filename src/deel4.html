@@ -1,28 +1,68 @@
 <section class="blad" id="plan">
   <h1>Mijn plan van 30 dagen</h1>
+  <div class="nu-taak js-only" id="vandaag" tabindex="-1"></div>
   <p class="inleiding">Kies je tempo en je startdag. Mis je een dag, schuif dan alles op. Haal niets in.</p>
   <div class="vel doen js-only">
     <div class="filters" id="tempokeuze" role="group" aria-label="Kies je tempo" style="margin-top:0">
-      <button type="button" data-t="rustig">Rustig, 3 afleveringen</button><button type="button" data-t="gewoon">Gewoon, 7</button><button type="button" data-t="stevig">Stevig, 10</button></div>
+      <button type="button" data-t="rustig">Rustig, 3 afleveringen</button><button type="button" data-t="gewoon">Gewoon, 7</button><button type="button" data-t="stevig">Stevig, 9</button></div>
     <div class="velden"><label>Ik begin op<input type="date" id="startdatum"></label></div>
     <div class="knoppen"><button type="button" class="knop licht" id="agenda">Zet in mijn agenda</button></div>
     <p class="bron">Je krijgt een agendabestand voor iPhone, Google Agenda of Outlook. Tik erop om de taken toe te voegen.</p>
     <p id="planstand" aria-live="polite" style="margin-bottom:0"></p>
   </div>
+  <p>De eerste open taak staat bovenaan. Vink ze af zodra je het resultaat hebt. Kies je een ander <a href="#startpunt">startpunt</a>, dan veranderen ook de opdrachten in je agenda-export. Je vinkjes blijven per tempo bewaard. Importeer alleen het nieuwe schema.</p>
+  <div class="route" data-route="tijd"><p>Benieuwd hoe zo’n maand er echt uitziet, met een week die misloopt? <a href="#dries">Kijk mee met Dries</a>. Je kan taken van een uur in twee stukken doen. Je eerste veilige pauze staat bij de montage.</p>
+    <details id="ploegen"><summary>Werk je in ploegen? Vergeet de dagen, tel blokken van dertig minuten</summary>
+    <p>Verdeel het rustige tempo over ongeveer 22 blokken. Doe ze in volgorde. Blokken met <strong>licht</strong> kunnen in de zetel, met een half oog open.</p>
+    <div class="tabel"><table class="stapel"><thead><tr><th scope="col">Blokken</th><th scope="col">Wat</th><th scope="col">Soort</th></tr></thead><tbody><tr><th scope="row">1 en 2</th><td data-k="Wat">Oefenvideo of videoscan, apps installeren</td><td data-k="Soort">licht</td></tr><tr><th scope="row">3 tot 6</th><td data-k="Wat">Les 1, 2 en 3, je reeks kiezen, jezelf interviewen</td><td data-k="Soort">licht</td></tr><tr><th scope="row">7 en 8</th><td data-k="Wat">Les 4 en 5, twee draaibonnen</td><td data-k="Soort">licht</td></tr><tr><th scope="row">9</th><td data-k="Wat">Uitstap 1 filmen, met de gezinskaart</td><td data-k="Soort">op een vrije dag</td></tr><tr><th scope="row">10 tot 13</th><td data-k="Wat">Les 7, aflevering 1 monteren</td><td data-k="Soort">aan tafel, uitgeslapen</td></tr><tr><th scope="row">14 en 15</th><td data-k="Wat">Eindcontrole, meekijker, posten, antwoorden</td><td data-k="Soort">licht</td></tr><tr><th scope="row">16 en 17</th><td data-k="Wat">Aflevering 2 monteren en posten</td><td data-k="Soort">aan tafel</td></tr><tr><th scope="row">18</th><td data-k="Wat">Uitstap 2 filmen</td><td data-k="Soort">op een vrije dag</td></tr><tr><th scope="row">19 en 20</th><td data-k="Wat">Aflevering 3 monteren</td><td data-k="Soort">aan tafel</td></tr><tr><th scope="row">21 en 22</th><td data-k="Wat">Posten, les 9, kiezen hoe je verdergaat</td><td data-k="Soort">licht</td></tr></tbody></table></div>
+    <p>In een nachtweek doe je twee lichte blokken, meer niet. In een rustige week vier of vijf. Dan ben je klaar na zes weken in plaats van vier. Dat is geen achterstand, dat is jouw tempo. Zet de taken dan niet in je agenda, maar vink ze hier af.</p></details></div>
+  <p><strong>Elke keer voor je openbaar post</strong> doe je de <a href="#eindcontrole">eindcontrole</a> uit les 8. Die paar minuten zitten in de tijd bij “post”.</p>
   %PLAN%
-  <p><strong>Elke week, naast het plan:</strong> drie keer tien minuten op bezoek bij accounts uit je streek (<a href="#nulreacties">les 8</a>). In het rustige tempo volstaat één keer.</p>
+  <p><strong>Extra als je tijd over hebt:</strong> drie keer tien minuten op bezoek bij accounts uit je streek (<a href="#nulreacties">les 8</a>). In het rustige tempo volstaat één keer.</p>
+  <p class="bron">De minuten zijn lezen en doen samen. Bekijk je ook de fragmenten, reken dan vijf tot tien minuten extra per les.</p>
   <div class="vel vb" id="herstart">
     <h2>Herstartkaart: week gemist?</h2>
-    <p>Ziek kind, late shift, geen goesting: het gebeurt iedereen. Je hoeft niets uit te leggen aan je kijkers en niets in te halen. Doe dit, in dertig minuten:</p>
-    <ol>
-      <li>Zoek drie oude filmpjes die je nog niet gebruikte: eten, een plek, je eigen handen.</li>
-      <li>Zet er drie zinnen tekst op die gewoon waar zijn. Bijvoorbeeld: “Deze week: geen uitstap.” “Wel dit teruggevonden.” “Waar moet ik naartoe zodra het weer lukt?”</li>
-      <li>Post. Zet daarna je startdag hierboven een week later en ga verder waar je was. Taken die al in je agenda staan, sleep je gewoon door.</li>
-    </ol>
+    <p>Ziek kind, late shift, geen goesting: het gebeurt iedereen. Je hoeft niets uit te leggen aan je kijkers en niets in te halen. Maak in een halfuur één video met wat je al hebt. Kies wat past:</p>
+    <div class="tabel"><table class="stapel"><thead><tr><th scope="col">Jij hebt</th><th scope="col">Maak dit</th><th scope="col">Zo begint het</th></tr></thead><tbody>
+      <tr><th scope="row">Twee of meer afleveringen</th><td data-k="Maak">Een tussenstand: van elke aflevering het beste beeld, met je oordeel eronder</td><td data-k="Begin">“Drie plekken. Eén wint. Je gaat het niet eens zijn.”</td></tr>
+      <tr><th scope="row">Een gezin aan de keukentafel</th><td data-k="Maak">Een stemming: leg foto’s van twee plekken op tafel, handen met steentjes kiezen</td><td data-k="Begin">“Eén plek mag terug. Zij beslissen.”</td></tr>
+      <tr><th scope="row">Eén restbeeld dat nog in je telefoon zit</th><td data-k="Maak">Wat je toen niet vertelde, met je vaste vraag erachter</td><td data-k="Begin">“Dit heb ik uit de vorige video geknipt.”</td></tr>
+      <tr><th scope="row">Een reactie van een kijker</th><td data-k="Maak">Die reactie in beeld, met jouw antwoord</td><td data-k="Begin">“[Naam] zegt dat ik mis ben.”</td></tr></tbody></table></div>
+    <p>Zet daarna je startdag hierboven een week later en ga verder waar je was. Taken die al in je agenda staan, sleep je gewoon door.</p>
+    <p><strong>Twee weken weg?</strong> Doe hetzelfde, maar schuif twee weken op en sla de cijfercheck een keer over. Je cijfers van voor de pauze zeggen weinig over nu.</p>
     <p><strong>Drie weken of langer weg?</strong> Begin niet opnieuw. Maak één video van 25 seconden met wat er in je keuken staat, met je oude vaste vraag. Lukt die, neem dan het rustige tempo vanaf week 3. Lukt die niet, dan heb je nu iets anders nodig dan een cursus, en dat is ook goed. Je reeks loopt niet weg.</p>
     <p>Heb je net een goede week, monteer dan één video extra en post hem nog niet. Dat is je reserve voor de volgende slechte week.</p>
   </div>
-  <p>Aan het einde? Ga naar <a href="#dag30">dag 30: vier mogelijke antwoorden</a>.</p>
+  <div class="vel doen" id="klantplan">
+    <h2>Je eerste voorstel · ook bij drie posts</h2>
+    <p><strong>Dag 32 · een uur plus bezoek.</strong> Kies één zaak uit je lijst. Vraag toestemming voor een privévoorbeeld van 15 seconden. Voor een gezin volstaan een leeg terras, een hoge stoel en de doorgang voor een buggy. Laat kinderen helemaal buiten beeld. Voor een reis gebruik je eigen opnames waarvoor commercieel gebruik is afgesproken.</p>
+    <p><strong>Dag 39 · 40 minuten.</strong> Zet het voorbeeld en twee andere filmpjes in je <a href="#pf1">portfolio</a>. Bekijk je <a href="#deal">prijsvoorstel</a>. Ga de <a href="#regels">reclameregels</a> na vóór je iets afspreekt.</p>
+    <p><strong>Dag 46 · 20 minuten.</strong> Drie keer minstens 8 op 12 en één onafhankelijke kijker? Stuur <a href="#mail1">de korte mail</a>. Liever anoniem? Vraag alleen feedback op een onherkenbaar fragment. Nog geen kijker of twijfel over de kwaliteit? Bewaar je concept en herneem de zwakste scène.</p>
+  </div>
+  <details id="reismaker"><summary>Maak je reisvideo’s? Zo ziet jouw eerste voorstel eruit</summary>
+    <p>Een buitenlands hotel aanschrijven met een klein account levert zelden iets op. Dichter bij huis heb je wel iets te bieden: beelden met een verhaal. Denk aan een B&amp;B in de Ardennen, een fietsverhuurder, een gemeentelijke toeristische dienst of een merk van rugzakken.</p>
+    <div class="mail" id="reis1">Onderwerp: Wat je niet ziet op de foto’s van [streek]
+
+Dag [naam],
+
+Vorige maand wandelde ik jullie route [naam]. Halverwege staat een bank zonder uitzicht. Iedereen gaat er zitten. Daar maakte ik een filmpje van twintig seconden over: [link]. Dit is een kijkvoorbeeld, over gebruik spreken we apart af.
+
+Ik maak “Mooi, hè? Wat je niet ziet”, korte verhalen bij reisbeelden. Voor jullie kan ik twee zulke filmpjes maken, zonder gezichten, voor jullie eigen kanaal: €150 met zes maanden gebruik.
+
+Zal ik er één idee bij uitwerken?
+
+[naam]
+[telefoon] | [portfolio]</div>
+    <button type="button" class="knop klein js-only" data-kopieer="reis1">Kopieer mail</button>
+    <p>Oude reisbeelden verkopen kan ook, maar alleen als je ze zelf maakte en iedereen die herkenbaar is daarmee akkoord gaat.</p></details>
+  <h2 id="maand2">En daarna: maand twee en drie</h2>
+  <p>Kies eerst je antwoord bij <a href="#dag30">dag 30</a>. Ga je door, dan is dit je ritme. Je hoeft geen lessen meer te lezen, dus er komt tijd vrij.</p>
+  <div class="tabel"><table class="stapel"><thead><tr><th scope="col">Tempo</th><th scope="col">Per twee weken</th><th scope="col">Einde van de maand</th></tr></thead><tbody>
+    <tr><th scope="row">Rustig</th><td data-k="Twee weken">Eén uitstap, twee video’s. Eén avond monteren per week.</td><td data-k="Einde">Eén tussenstand. In maand twee leg je je zes video’s naast elkaar en lees je les 9 opnieuw.</td></tr>
+    <tr><th scope="row">Gewoon</th><td data-k="Twee weken">Eén uitstap plus één goedkope, vier video’s.</td><td data-k="Einde">Eén tussenstand, en één aflevering samen met een andere maker.</td></tr>
+    <tr><th scope="row">Stevig</th><td data-k="Twee weken">Twee uitstappen, vijf video’s.</td><td data-k="Einde">Eén tussenstand, en taak 1 tot 3 van les 10.</td></tr></tbody></table></div>
+  <p><strong>Werk je in ploegen of met wisselende uren?</strong> Denk niet in weken maar in drie blokken: een <strong>filmdag</strong>, een <strong>montageavond</strong> en een <strong>klaarzetmoment</strong> waarop je alles inplant. Je hebt er van elk één nodig per twee weken, in die volgorde. Op welke dag ze vallen, maakt niet uit.</p>
+  <p><strong>Drie momenten om je reeks te bekijken</strong>: na acht video’s kies je je beste begin en maak je dat vast. Na twaalf schrap je je zwakste soort aflevering. Na zestien beslis je of je reeks een tweede vaste vraag krijgt.</p>
 </section>
 
 <section class="blad js-only" id="bord">
@@ -40,26 +80,27 @@
 
 <section class="blad js-only" id="draaibon">
   <h1>Draaibon</h1>
-  <p class="inleiding">Een invulblad waarop je hele video past. Het eerste deel vul je in vóór je vertrekt, het tweede erna.</p>
+  <p class="inleiding">Een invulblad waarop je hele video past. Het eerste deel vul je in vóór je vertrekt, het tweede erna. Zin 1 tot 5 zijn de vijf bouwstenen uit <a href="#les-5">les 5</a>.</p>
   <div class="planner">
-    <form onsubmit="return false">
+    <form id="bonform" onsubmit="return false">
+      <p style="margin-top:0"><button type="button" class="knop licht klein" id="bon-mini" aria-pressed="false">Toon alleen drie vakjes</button></p>
       <h2 style="margin-top:0">Voor je vertrekt</h2>
       <div class="velden">
         <label>Aflevering<input type="text" inputmode="numeric" data-v="b-nr" placeholder="1"></label>
         <label>Reeks<input type="text" data-v="b-reeks" placeholder="Zou ik teruggaan?"></label>
         <label class="breed">Plek of activiteit<input type="text" data-v="b-plek" placeholder="Ramenbar aan de Vrijdagmarkt"></label>
-        <label class="breed">Verwachting, weddenschap of regel<span class="hint">Wat kan er mislukken?</span><input type="text" data-v="b-inzet"></label>
         <label class="breed">Eerste beeld<span class="hint">Wat gebeurt er in seconde nul?</span><input type="text" data-v="b-beeld"></label>
-        <label class="breed">Eerste zin<span class="hint">Inspiratie nodig? Kijk bij de <a href="#startzinnen">startzinnen</a>.</span><input type="text" data-v="b-hook"></label>
-        <label class="breed">Reactievraag<span class="hint">Te beantwoorden in drie woorden.</span><input type="text" data-v="b-vraag"></label>
+        <label class="breed mini">Zin 1, de blikvanger<span class="hint">Je eerste zin. Inspiratie nodig? Kijk bij de <a href="#startzinnen">startzinnen</a>.</span><input type="text" data-v="b-hook"></label>
+        <label class="breed mini">Zin 2, de inzet<span class="hint">Je verwachting, weddenschap of regel. Wat kan er mislukken?</span><input type="text" data-v="b-inzet"></label>
+        <label class="breed mini">Reactievraag<span class="hint">Je sluit ermee af. Te beantwoorden in drie woorden.</span><input type="text" data-v="b-vraag"></label>
         <label class="breed">Wie stuurt dit naar wie?<input type="text" data-v="b-stuur"></label>
       </div>
-      <h2>Achteraf</h2>
+      <h2 class="achteraf">Achteraf</h2>
       <div class="velden">
-        <label class="breed">Drie momenten<textarea data-v="b-momenten"></textarea></label>
-        <label class="breed">Wending<span class="hint">Maar toen…</span><input type="text" data-v="b-wending"></label>
+        <label class="breed">Zin 3, het moment<span class="hint">Schrijf er drie op en kies de beste.</span><textarea data-v="b-momenten"></textarea></label>
+        <label class="breed">Zin 4, de wending<span class="hint">Maar toen…</span><input type="text" data-v="b-wending"></label>
         <label class="breed">Wat ik er écht van vind<span class="hint">Zoals je het tegen een vriend zegt.</span><textarea data-v="b-mening"></textarea></label>
-        <label class="breed">Oordeel<input type="text" data-v="b-oordeel"></label>
+        <label class="breed">Zin 5, je oordeel<input type="text" data-v="b-oordeel"></label>
         <label class="breed">Tekst in beeld<span class="hint">Hoogstens acht woorden.</span><input type="text" data-v="b-tekst"></label>
       </div>
     </form>
@@ -78,7 +119,7 @@
   <details><summary>Waarom werken ze? Zes patronen om je eigen zin te maken</summary><div class="tabel"><table class="stapel"><thead><tr><th scope="col">Patroon</th><th scope="col">Zo bouw je het</th><th scope="col">Drie keer anders</th></tr></thead><tbody>
     <tr><th scope="row">Feit, dan twijfel</th><td data-k="Bouw">Een getal of feit, en één kort woord dat je mening verraadt</td><td data-k="Anders">“€19 voor lasagne. Oké.” / “Vier graden. Vrijwillig.” / “Zes tafels. Voor heel Gent.”</td></tr>
     <tr><th scope="row">Iemand reageert</th><td data-k="Bouw">Wat een ander deed of zei, zonder uitleg</td><td data-k="Anders">“Ze legde er ongevraagd een lepel bij.” / “De begeleider zuchtte.” / “Mama legde haar vork neer.”</td></tr>
-    <tr><th scope="row">Bekentenis</th><td data-k="Bouw">Iets waar je je een beetje voor schaamt</td><td data-k="Anders">“Ik ben ingehaald door kinderen.” / “Ik heb gesnurkt.” / “Ik deed alsof ik een bericht kreeg.”</td></tr>
+    <tr><th scope="row">Bekentenis</th><td data-k="Bouw">Iets waar je je een beetje voor schaamt</td><td data-k="Anders">“Ik ben ingehaald door kinderen.” / “Ik heb gesnurkt.” / “Ik wees gewoon iets aan.”</td></tr>
     <tr><th scope="row">Verwachting die breekt</th><td data-k="Bouw">Wat je dacht, en één woord dat het omdraait</td><td data-k="Anders">“Ik kwam ontspannen. Toen zag ik het bad.” / “Vijf minuten, zei ik.” / “Van buiten: nee.”</td></tr>
     <tr><th scope="row">Er staat iets op het spel</th><td data-k="Bouw">Wie verliest wat?</td><td data-k="Anders">“Wie eerst uitligt, betaalt.” / “Zit papa mis, dan is het dessert voor hem.” / “Mijn nummer één kan vandaag vallen.”</td></tr>
     <tr><th scope="row">Eén vreemd detail</th><td data-k="Bouw">Het ding dat je aan iedereen zou vertellen</td><td data-k="Anders">“De kok roept je naam.” / “Je krijgt hier een schort voor de soep.” / “Er is geen menukaart.”</td></tr>
@@ -160,6 +201,15 @@ Speel een ongeduldige kijker. Zeg per zin of je blijft kijken of doorscrolt, en 
 
 Geef mij acht vragen om mee te eindigen. Twee laten de kijker kiezen, twee nodigen uit om mij tegen te spreken, twee vragen om een aanvulling en twee gaan over herkenning. Elke vraag moet je in drie woorden kunnen beantwoorden. Zeg welke jij zou kiezen.</div>
       <button type="button" class="knop klein js-only" data-kopieer="pr4">Kopieer</button></details>
+    <details><summary>Klink ik nog zoals mezelf?</summary>
+      <div class="mail" id="pr9" data-prompt>Hieronder staan twee teksten van mij. Tekst 1 is wat ik letterlijk zei in een spraakbericht aan een vriend. Tekst 2 is wat ik voor mijn video insprak.
+
+Tekst 1: [plak de tekst van je spraakbericht]
+Tekst 2: [plak je ingesproken tekst]
+
+Vergelijk ze. Welke woorden gebruik ik in 1 die uit 2 verdwenen zijn? Waar zijn mijn zinnen in 2 langer, netter of vlakker? Waar zweeg of twijfelde ik in 1 en niet in 2? Geef mij dan tekst 2 terug met hoogstens vier wijzigingen, en gebruik daarvoor alleen woorden uit tekst 1.</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr9">Kopieer</button>
+      <p class="bron">Zo krijg je tekst uit je stem: tik in je notities op de microfoon van je toetsenbord en speel je bericht af, of dicteer het opnieuw.</p></details>
     <details><summary>Wat vertellen mijn cijfers?</summary>
       <div class="mail" id="pr5" data-prompt>Dit zijn de cijfers van mijn video’s:
 {cijfers|per video: weergaven, kijkers na 3 seconden, kijktijd, doorgestuurd, bewaard, reacties, nieuwe volgers}
@@ -207,7 +257,7 @@ Mijn mail:
     <tr><td>2. Tapas</td><td>280</td><td>31%</td><td>7 s</td><td>De gevel</td></tr>
     <tr><td>3. Pizza</td><td>190</td><td>29%</td><td>6 s</td><td>Ella legt de reeks uit</td></tr>
   </tbody></table></div>
-  <p>De kijktijd zakt, maar dat is logisch: twee op de drie mensen waren al weg voor Luc iets zei, en die trekken het gemiddelde omlaag. Ze kijkt dus eerst naar seconde 3. Daar zit het verschil: twee keer kwam Luc te laat in beeld. Ze verandert maar één ding. <strong>Elke video begint voortaan met Lucs briefje.</strong></p>
+  <p>De kijktijd zakt, maar dat is logisch: twee op de drie mensen waren al weg voor Luc iets zei, en die trekken het gemiddelde omlaag. Ze kijkt dus eerst naar seconde 3, zoals de <a href="#beslisregel">beslisregel</a> zegt. Twee van de drie zitten onder 35%. Wat deed die ene goede anders? Luc kwam meteen in beeld, twee keer kwam hij te laat. Ze verandert maar één ding. <strong>Elke video begint voortaan met Lucs briefje.</strong></p>
 
   <h2>Aflevering 4 tot 7: bijsturen</h2>
   <p>Aflevering 4 begint opnieuw met het briefje: 890 weergaven. Iemand schrijft: “Neem hem eens mee naar een sushiband.” Dat wordt aflevering 5, met die reactie in beeld. Luc houdt de bordjes bij op een servet. Die video wordt vaker doorgestuurd dan al haar vorige samen, telkens met dezelfde zin: “Dit is papa.”</p>
@@ -216,6 +266,7 @@ Mijn mail:
   <h2>Dag 30</h2>
   <p>Van 410 naar 560 volgers. Geen virale video. Wel een reeks waar mensen naar vragen, een begin dat werkt, en een lijst met elf tips van kijkers. Ze begint aan seizoen twee. Haar eerste zaak mailt ze pas drie maanden later: lees verder in <a href="#les-10">les 10</a>.</p>
   <div class="feit"><p><strong>Wat Ella goed deed,</strong> had niets met geluk te maken. Ze keek eerst naar anderen, maakte iets wat alleen zij kan, veranderde één ding tegelijk en nam reacties ernstig.</p></div>
+  <p class="ander">Andere verhalen: <a href="#sam">Sam, zonder gezicht of stem</a>, <a href="#jonas">Jonas, met een archief vol reisbeelden</a>, <a href="#dries">Dries, met twee kinderen en ploegen</a>.</p>
 </section>
 
 <section class="blad" id="sam">
@@ -228,35 +279,139 @@ Mijn mail:
   <div class="vel vb"><p style="margin:0"><strong>Vaste vraag:</strong> kan je hier alleen zitten zonder je bekeken te voelen?<br><strong>Regels:</strong> altijd alleen, nooit langer dan een uur, hoogstens €15.<br><strong>Handtekening:</strong> altijd dezelfde blauwe mouw, tekst links boven het midden, geen muziek.<br><strong>Vast einde:</strong> een score op vijf lege stoelen.</p></div>
   <h2>Aflevering 1, seconde per seconde</h2>
   <div class="vel vb"><div class="tabel"><table class="stapel"><thead><tr><th scope="col">Tijd</th><th scope="col">Beeld</th><th scope="col">Tekst</th><th scope="col">Geluid</th></tr></thead><tbody>
-    <tr><th scope="row">0–4 s</th><td data-k="Beeld">Mouw schuift een tweede stoel weg</td><td data-k="Tekst">“Tafel voor één.” Klein: Leuven, €11</td><td data-k="Geluid">Stoelpoten op tegels</td></tr>
-    <tr><th scope="row">4–9 s</th><td data-k="Beeld">Twee menukaarten, één wordt weggenomen</td><td data-k="Tekst">“Ze bracht toch twee menukaarten.”</td><td data-k="Geluid">Geroezemoes</td></tr>
-    <tr><th scope="row">9–15 s</th><td data-k="Beeld">Soep, lepel, damp</td><td data-k="Tekst">“Ik deed alsof ik een bericht kreeg.”</td><td data-k="Geluid">Lepel tegen kom</td></tr>
-    <tr><th scope="row">15–21 s</th><td data-k="Beeld">Een schoteltje met een koekje</td><td data-k="Tekst">“Toen kreeg ik een koekje dat niemand anders kreeg.”</td><td data-k="Geluid">Bijna stil</td></tr>
+    <tr><th scope="row">0–4 s</th><td data-k="Beeld">Mouw schuift een tweede stoel weg</td><td data-k="Tekst">“Eén persoon? Ja, één.” Klein: Leuven, €11</td><td data-k="Geluid">Stoelpoten op tegels</td></tr>
+    <tr><th scope="row">4–9 s</th><td data-k="Beeld">Een hand haalt het tweede bestek weer weg</td><td data-k="Tekst">“Er was voor twee gedekt.”</td><td data-k="Geluid">Geroezemoes</td></tr>
+    <tr><th scope="row">9–15 s</th><td data-k="Beeld">Soep, lepel, damp</td><td data-k="Tekst">“Ik las drie keer dezelfde kaart.”</td><td data-k="Geluid">Lepel tegen kom</td></tr>
+    <tr><th scope="row">15–21 s</th><td data-k="Beeld">Een schoteltje met een koekje</td><td data-k="Tekst">“Maar toen kreeg ik een koekje. Alleen ik.”</td><td data-k="Geluid">Bijna stil</td></tr>
     <tr><th scope="row">21–27 s</th><td data-k="Beeld">Vijf getekende stoeltjes op een servet, vier ingekleurd</td><td data-k="Tekst">“4 op 5. Waar eet jij alleen?”</td><td data-k="Geluid">Potlood op papier</td></tr>
   </tbody></table></div>
   <p><strong>Bijschrift:</strong> Alleen eten in Leuven, met een budget van vijftien euro. Plek: @[zaak]. Waar ga jij als je geen zin hebt in gezelschap?</p></div>
   <h2>Week 2 en 3: één trede hoger</h2>
   <p>Sam post aflevering 1 voor iedereen: 340 weergaven, 2 reacties. Eén daarvan is “de bib, laatste tafel links”. Dat wordt aflevering 2, met die reactie in beeld. Voor de kijkerstest vraagt Sam niemand. De video blijft drie dagen liggen, en dan ziet Sam het zelf: de tekst bij seconde 9 verdwijnt voor je hem gelezen hebt. Vanaf dan blijft elke zin vier seconden staan.</p>
   <h2>Een bekende ontdekt het</h2>
-  <p>Een studiegenoot stuurt: “Dit is toch jouw jas?” Sam antwoordt: “Klopt. Hou het nog even voor jou, dan mag jij de volgende plek kiezen.” Aflevering 3 speelt zich af op de plek die deze studiegenoot tipte.</p>
+  <p>Een studiegenoot stuurt: “Dit is toch jouw jas?” Sam wacht een uur en antwoordt: “Haha ja. Niet doorvertellen hé.” Het antwoord: “Nee tuurlijk. Moet je eens naar dat Koreaans aan het station.” Meer was het niet. Aflevering 3 speelt zich daar af.</p>
+  <p>Een week later gaat het minder vlot. In de groepschat van het studentenhuis staat een schermafdruk, met drie lachende gezichtjes. Sam zet de telefoon weg en doet die avond niets. ’s Ochtends typt Sam: “Ja, dat ben ik. Zondag het Koreaans.” Eén iemand antwoordt nog: “Neem foto’s van de kaart.” Daarna gaat het over de afwas. In <a href="#uitgelachen">les 3</a> staat wat je kan doen als het niet zo snel overwaait.</p>
   <h2>Dag 30</h2>
   <p>Drie afleveringen, 74 volgers, geen gezicht. De derde video werd het vaakst bewaard: mensen maken lijstjes van plekken om alleen te zitten. Sam verandert daarom één ding voor de volgende maand: naam en prijs komen voortaan ook groot in beeld.</p>
   <div class="feit"><p><strong>Wat Sam herkenbaar maakt,</strong> is geen gezicht. Het zijn een mouw, een plaats voor de tekst, een stilte en een vraag die veel mensen zich stellen maar niemand hardop zegt.</p></div>
+  <p class="ander">Andere verhalen: <a href="#kijkmee">Ella, die al een jaar post</a>, <a href="#jonas">Jonas, met een archief vol reisbeelden</a>, <a href="#dries">Dries, met twee kinderen en ploegen</a>.</p>
+</section>
+
+<section class="blad" id="dries">
+  <h1>Kijk mee met Dries</h1>
+  <p class="inleiding">Twee kinderen, wisselende uren, drie filmpjes per video. En een week die volledig misloopt.</p>
+  <p class="bron">Ook Dries en zijn gezin zijn verzonnen, net als de bedragen en de cijfers.</p>
+  <p><strong>Dries, 36, uit Izegem.</strong> Werkt in ploegen, twee kinderen van vier en zeven. Postte ooit twaalf video’s en stopte. Budget: €60 per maand. Afspraak met zijn vrouw Eva: handen en ruggen mogen, gezichten niet, en beiden kijken mee voor hij post.</p>
+  <h2>Weken 1 en 2: de late shift</h2>
+  <p>Hij doet vijf blokken van een halfuur, allemaal in de zetel. Vraag A wordt “Mogen we terugkomen?”, vraag B “Wat kost een namiddag met vier?”. De kinderen kleuren zelf hun stemkaarten: een rode en een groene. Dat kost hem een halve zondag die hij toch had.</p>
+  <h2>Uitstap 1: de kinderboerderij, €19</h2>
+  <div class="vel vb"><div class="tabel"><table class="stapel"><thead><tr><th scope="col">Filmpje</th><th scope="col">Gepland</th><th scope="col">Wat er gebeurde</th><th scope="col">In de video</th></tr></thead><tbody><tr><th scope="row">1. De stemming</th><td data-k="Gepland">Drie kaarten naast elkaar</td><td data-k="Wat er gebeurde">De jongste stak haar kaart in de geitenbak</td><td data-k="In de video">“Dit was de rode kaart. Ze is op.”</td></tr><tr><th scope="row">2. De plek</th><td data-k="Gepland">De ingang, zonder mensen</td><td data-k="Wat er gebeurde">Regen. Hij filmde vier paar laarzen.</td><td data-k="In de video">“Kinderboerderij met vier, €19. Het regende al voor we betaalden.”</td></tr><tr><th scope="row">3. Het oordeel</th><td data-k="Gepland">De kaarten op het dashboard</td><td data-k="Wat er gebeurde">Eén natte groene kaart op het dashboard</td><td data-k="In de video">“Twee keer groen dus. De geit telt niet mee. Of wel?”</td></tr></tbody></table></div></div>
+  <p>Aflevering 1 staat online na zijn vrije dinsdag: 420 weergaven, 9 reacties. Zeven ervan stemmen of de geit meetelt. Aflevering 2, met alleen het bonnetje en de brooddoos: 160 weergaven, geen reacties.</p>
+  <h2>Hij kijkt, en verandert één ding</h2>
+  <p>Aflevering 2 begon met de kassa. Na drie seconden keek nog 27%, bij aflevering 1 was dat 49%. Hij wil eerst zijn vraag B schrappen, maar twee video’s zeggen dat niet. Wat hij wél ziet: in de ene begint er iets mis te lopen, in de andere ligt er een bonnetje. De volgende keer komt <strong>het kind zijn kaart eerst</strong>, wat de vraag ook is.</p>
+  <h2>Week 4 en 5: nachten, en een kind met koorts</h2>
+  <p>Tien dagen niets. Dries haalt niets in. Op de zesde dag maakt hij met de <a href="#herstart">herstartkaart</a> een video aan de keukentafel: twee tekeningen, “Eén plek mag terug. Zij beslissen.” Achttien minuten werk, 210 weergaven, en de oudste vraagt of er morgen weer gestemd wordt.</p>
+  <h2>Uitstap 2: het zwembad, €24</h2>
+  <p>In een zwembad film je niet, dus filmt hij de drie natte handdoeken op de fietsen. “De oudste zegt rood. Hij kan nu zwemmen.” Je moet even nadenken, en dan weet je het: hij heeft het kikkerbad niet meer nodig. Eva stuurt hem naar haar zus. Dat is voor Dries het bewijs dat hij werkt: 380 weergaven, 11 keer doorgestuurd.</p>
+  <h2>Na zes weken</h2>
+  <p>Drie afleveringen en een herstartvideo, €43 uitgegeven, 38 nieuwe volgers. Geen wonder, wel een vorm die past in een ploegenrooster. Hij gaat door met één video per twee weken en schrapt de uitstap die hij toch niet leuk vond.</p>
+  <div class="feit"><p><strong>Wat Dries anders deed</strong> dan bij zijn eerste twaalf video’s: hij filmde wat er misliep in plaats van te wachten tot het klaar was. En hij spaarde geen dagen op.</p></div>
+  <p class="ander">Andere verhalen: <a href="#kijkmee">Ella, die al een jaar post</a>, <a href="#sam">Sam, zonder gezicht of stem</a>, <a href="#jonas">Jonas, met een archief vol reisbeelden</a>.</p>
+</section>
+
+<section class="blad" id="jonas">
+  <h1>Kijk mee met Jonas</h1>
+  <p class="inleiding">Van 214 filmpjes van één oude reis naar één video van 35 seconden.</p>
+  <p class="bron">Ook Jonas is verzonnen, net als zijn reis en zijn cijfers.</p>
+  <p><strong>Jonas, 34, uit Hasselt.</strong> Goede camera, mooie beelden, montages vol muziek. Zijn vrienden zeggen altijd hetzelfde: “Prachtig, man.” En dan scrollen ze door. In <a href="#draad">les 3</a> vond hij zijn draad: <strong>“Mooi, hè? Wat je niet ziet.”</strong> Nu moet er een video komen.</p>
+
+  <h2>Stap 1: het beeld waar iets misging</h2>
+  <p>Vier dagen Kreta, 214 filmpjes. Jonas kijkt ze één keer op dubbele snelheid en vraagt bij elk mooi beeld: wat was er vijf minuten eerder gebeurd? Bij het leegste strand van de reis moet hij lachen. De bus was weg.</p>
+
+  <h2>Stap 2: hij vertelt het, vóór hij schrijft</h2>
+  <p>Hij stuurt een spraakbericht naar een vriend die er niet bij was. Dit is het, letterlijk:</p>
+  <div class="mail">“Ja, dus dat strand, iedereen zegt amai hoe mooi. Maar eigenlijk zaten we daar gewoon vast. Ik had het uurrooster van de zomer bekeken en het was oktober. En Tine had dat nog gevraagd, ben je zeker, en ik zeg ja. Ja ja. Drie keer. Euh… En dan hebben we daar twee uur gezeten en dat was eigenlijk het beste van heel die reis. En ik heb dat nooit gezegd, maar ik wist het al toen we uitstapten. Het hing daar gewoon, aan die halte. Ik wou niet terug naar het hotel.”</div>
+  <p>De laatste drie zinnen gaan plots trager. Daar verandert zijn stem, dus <strong>daar zit de video</strong>.</p>
+
+  <h2>Stap 3: vier versies van het idee</h2>
+  <div class="vel vb"><div class="tabel"><table class="stapel"><thead><tr><th scope="col">Versie</th><th scope="col">Waarom wel of niet</th></tr></thead><tbody>
+    <tr><th scope="row">1. “Vier dagen Kreta in 40 seconden”</th><td>Nee. Dat is “en toen, en toen”. Je kan elk beeld weglaten zonder dat je iets mist.</td></tr>
+    <tr><th scope="row">2. “Drie tips voor de bus op Kreta”</th><td>Nee. Nuttig, maar iedereen kan dit maken. Jonas zit er niet in.</td></tr>
+    <tr><th scope="row">3. “We misten de bus en het werd onze mooiste dag”</th><td>Bijna. Alleen verklapt de eerste zin al hoe het afloopt.</td></tr>
+    <tr><th scope="row">4. “Mooi, hè? De laatste bus was net weg.”</th><td>Ja. Je weet waar het over gaat, je weet niet hoe het afloopt, en de bekentenis zit nog in zijn achterzak.</td></tr></tbody></table></div></div>
+
+  <h2>Stap 4: vijf zinnen, vijf bouwstenen</h2>
+  <div class="vel vb"><div class="tabel"><table class="stapel"><thead><tr><th scope="col">Tijd</th><th scope="col">Beeld uit het archief</th><th scope="col">Stem</th><th scope="col">Geluid</th></tr></thead><tbody>
+    <tr><th scope="row">0–4 s, blikvanger</th><td data-k="Beeld">Het lege strand, zijn mooiste beeld</td><td data-k="Stem">“Mooi, hè? De laatste bus was hier net weg.”</td><td data-k="Geluid">Zee</td></tr>
+    <tr><th scope="row">4–10 s, inzet</th><td data-k="Beeld">De lege weg, een bushokje in de verte</td><td data-k="Stem">“Ik had het uurrooster van de zomer bekeken. Het was oktober.”</td><td data-k="Geluid">Wind, krekels</td></tr>
+    <tr><th scope="row">10–17 s, moment</th><td data-k="Beeld">Tine van achteren, met haar rugzak. Dan haar schoenen in het zand.</td><td data-k="Stem">“Tine vroeg drie keer of ik zeker was. Drie keer ja.”</td><td data-k="Geluid">Stappen</td></tr>
+    <tr><th scope="row">17–28 s, wending</th><td data-k="Beeld">Twee paar voeten, de zon zakt. Eén lang beeld.</td><td data-k="Stem">“Maar ik wist het al toen we uitstapten. Het hing aan de halte.” <em>(twee tellen stil)</em> “Ik wou nog niet terug.”</td><td data-k="Geluid">Alles valt weg, dan opnieuw de zee</td></tr>
+    <tr><th scope="row">28–35 s, oordeel</th><td data-k="Beeld">Tine lacht, onscherp, uit een mislukt filmpje</td><td data-k="Stem">“Ze hoort het nu voor het eerst. Wat heb jij nooit opgebiecht over een reis?”</td><td data-k="Geluid">Haar lach</td></tr></tbody></table></div>
+  <p><strong>Bijschrift:</strong> Strand op Kreta waar in oktober geen bus meer rijdt. Uurrooster hieronder, zodat jij het wel weet. Wat heb jij nooit opgebiecht over een reis?</p></div>
+
+  <h2>Stap 5: monteren met wat er is</h2>
+  <ol>
+    <li><strong>Eerst zijn stem,</strong> ingesproken in één keer, met het spraakbericht nog in zijn oor. Hij gebruikt poging twee.</li>
+    <li><strong>Dan zeven filmpjes</strong> uit de 214. Er is geen beeld van het uurrooster, dus dat zegt hij gewoon. Je hoeft niet te tonen wat je vertelt.</li>
+    <li><strong>Liggend wordt staand:</strong> hij zoomt in op één ding per beeld. Bij het strand is dat de waterlijn, niet de rotsen links.</li>
+    <li><strong>Het geluid van de zee</strong> haalt hij uit een filmpje dat hij niet gebruikt. Muziek laat hij weg.</li>
+    <li><strong>Wat eruit gaat:</strong> zijn zonsondergang met de drone. Het duurste beeld van de reis, maar er zit geen ruzie, geen bus en geen Tine in.</li>
+  </ol>
+  <p>Totaal: twee uur, waarvan een halfuur kijken. En hij vroeg het eerst aan Tine. Die wou de video zien voor hij online ging, en zei toen: “Dus jíj was dat.”</p>
+
+  <h2>Zijn archiefdraaibon</h2>
+  <p>Bij een oude reis vul je de <a href="#draaibon">draaibon</a> van onder naar boven in. Kopieer deze en begin bij de laatste regel:</p>
+  <div class="vel vb"><div class="mail" id="ab1">1. Eerste zin: [zeg waar je bent, zonder te verklappen hoe het afloopt]
+2. Inzet: [wat dacht je toen dat er zou gebeuren?]
+3. Moment: [wat deed of zei de ander?]
+4. Wending: Maar [wat je toen niet vertelde]
+5. Laatste zin en vraag: [wat is er nu anders? wat vraag je de kijker?]
+
+Eerst in te vullen:
+- Welk beeld kies ik, en wat gebeurde er vijf minuten eerder?
+- Waar in mijn spraakbericht verandert mijn stem?
+- Wie staat erop, en vond die het goed?</div>
+    <button type="button" class="knop klein js-only" data-kopieer="ab1">Kopieer archiefdraaibon</button></div>
+
+  <h2>En dan de volgende</h2>
+  <p>Zijn oude reisvideo’s haalden rond de 200 weergaven en hoogstens twee reacties. Deze haalt er 610, met 23 reacties. Bijna allemaal zijn het bekentenissen.</p>
+
+  <h2 id="archiefplan">Archiefplan van Jonas · zeven afleveringen uit drie oude reizen</h2>
+  <p>Test A en B in dezelfde vorm met de eerste vier verhalen. Hou de eerste drie rond 25 seconden. Het uitgewerkte voorbeeld van 35 seconden is de langere versie. Kort het in door het uurrooster alleen te tonen en de drie vragen van Tine tot één te beperken. Kies na vier afleveringen één vraag. Probeer daarna pas een andere vorm.</p>
+  <details class="js-only"><summary>Maak je eigen archiefplan</summary><div class="velden"><label>Aflevering 1 · A<input type="text" data-v="arch1" placeholder="Plek, beeld en wat er gebeurde"></label><label>Aflevering 2 · B<input type="text" data-v="arch2" placeholder="Plek, beeld en wat er gebeurde"></label><label>Aflevering 3 · B<input type="text" data-v="arch3" placeholder="Plek, beeld en wat er gebeurde"></label><label>Aflevering 4 · A<input type="text" data-v="arch4" placeholder="Plek, beeld en wat er gebeurde"></label><label>Aflevering 5 · gekozen vraag<input type="text" data-v="arch5" placeholder="Plek, beeld en wat er gebeurde"></label><label>Aflevering 6 · zelfde vraag<input type="text" data-v="arch6" placeholder="Plek, beeld en wat er gebeurde"></label><label>Aflevering 7 · tussenstand<input type="text" data-v="arch7" placeholder="Plek, beeld en wat er gebeurde"></label></div></details>
+  <div class="tabel"><table class="stapel"><thead><tr><th scope="col">Aflevering</th><th scope="col">Beeld en spraakbericht</th><th scope="col">Vorm</th><th scope="col">Eerste en laatste zin</th></tr></thead><tbody><tr><th scope="row">1. Kreta, vraag A: wat verzweeg ik?</th><td data-k="Beeld en spraakbericht">Leeg strand. “Ik wist het al van die bus.”</td><td data-k="Vorm">Bekentenis</td><td data-k="Eerste en laatste zin">“De laatste bus was hier net weg.” → “Ze hoort het nu voor het eerst.”</td></tr><tr><th scope="row">2. Kreta, vraag B: wat zie je niet op de foto?</th><td data-k="Beeld en spraakbericht">Restaurant vol bloemen. “Wij zaten daar gewoon tussen die familie.”</td><td data-k="Vorm">Bekentenis</td><td data-k="Eerste en laatste zin">“Ik sta op de trouwfoto’s van mensen die ik niet ken.” → “Wij wilden alleen een salade.”</td></tr><tr><th scope="row">3. Zwitserland, vraag B</th><td data-k="Beeld en spraakbericht">Een meer, een kaart in de wind. “We hebben een uur niet gepraat.”</td><td data-k="Vorm">Bekentenis</td><td data-k="Eerste en laatste zin">“Op deze foto zijn we al een uur kwaad.” → “Links staat bij ons aan de muur.”</td></tr><tr><th scope="row">4. Zwitserland, vraag A</th><td data-k="Beeld en spraakbericht">Berghut. “We hadden te weinig water mee en ik zei dat ik geen dorst had.”</td><td data-k="Vorm">Bekentenis</td><td data-k="Eerste en laatste zin">“Pa, je had gelijk over dat water.” → “Ik zeg het je hier, dan kan je niet antwoorden.”</td></tr><tr><th scope="row">5. Uit de reacties</th><td data-k="Beeld en spraakbericht">Zijn eigen hotelgang bij nacht</td><td data-k="Vorm">Iemand anders vertelt</td><td data-k="Eerste en laatste zin">“Mijn man denkt al zes jaar dat het hotel volzet was.” → “Zij mag anoniem blijven. Hij ook.”</td></tr><tr><th scope="row">6. Portugal</th><td data-k="Beeld en spraakbericht">Een vuurtoren, twintig keer gefilmd. “Ik weet niet waarom ik daar bleef komen.”</td><td data-k="Vorm">Kijken, zonder conflict</td><td data-k="Eerste en laatste zin">“Elke avond om negen uur gaat dit licht aan.” → “Ik had gewoon niemand om tegen te zeggen dat het mooi was.”</td></tr><tr><th scope="row">7. Tussenstand</th><td data-k="Beeld en spraakbericht">Eén beeld per aflevering</td><td data-k="Vorm">Aftellen</td><td data-k="Eerste en laatste zin">“Zes mooie foto’s. Eén ervan is echt zo mooi als hij lijkt.” → “Welke leugen was de beste?”</td></tr></tbody></table></div>
+  <h3>De aflevering die bijna niet lukte</h3>
+  <p>Bij de berghut (4) had Jonas drie versies die nergens over gingen. “We hadden te weinig water mee” is een feit, geen verhaal. Hij vroeg zich af <strong>wie dit niet mag horen</strong>. Zijn vader, die hem die ochtend nog had gebeld over water. Toen was het klaar in tien minuten. Zit jij vast, stel dan die vraag.</p>
+  <p><strong>Raakt je archief op?</strong> Neem dan geen nieuwe reis, maar dezelfde foto met een andere vraag. Of vraag aan wie mee was: “Wat herinner jij je hiervan?” Dat is bijna nooit hetzelfde als wat jij onthield.</p>
+  <div class="feit"><p><strong>Wat Jonas anders deed,</strong> zat niet in zijn beelden. Die waren al goed. Hij vertelde iets wat hij liever voor zichzelf had gehouden.</p></div>
+  <p class="ander">Andere verhalen: <a href="#kijkmee">Ella, die al een jaar post</a>, <a href="#sam">Sam, zonder gezicht of stem</a>, <a href="#dries">Dries, met twee kinderen en ploegen</a>.</p>
+</section>
+
+<section class="blad" id="kijklijst">
+  <h1>Kijklijst</h1>
+  <p class="inleiding">Alle fragmenten uit de cursus samen, met de opdracht erbij. Eén per dag is genoeg.</p>
+  %KIJKLIJST%
 </section>
 
 <section class="blad" id="woorden">
   <h1>Woordenlijst</h1>
   <p class="inleiding">Vreemd woord gezien? Hier staat het in gewone taal.</p>
   <dl class="woorden">
+    <dt>AE/AF-vergrendeling</dt><dd>Je iPhone zet scherpte en licht vast, zodat de belichting minder verandert. Je krijgt het door je vinger op je onderwerp te houden.</dd>
     <dt>Algoritme</dt><dd>Het systeem dat per persoon kiest welke video’s die te zien krijgt.</dd>
+    <dt>Blikvanger</dt><dd>Je sterkste beeld, helemaal vooraan in je video.</dd>
     <dt>Bijschrift</dt><dd>De tekst onder je video. In de montage-app betekent “bijschriften” soms ook ondertitels.</dd>
     <dt>Cover of omslag</dt><dd>Het stilstaande beeld van je video op je profiel.</dd>
+    <dt>Clip</dt><dd>Een stukje film op je tijdlijn. In deze cursus zeggen we meestal “filmpje”.</dd>
     <dt>Collab</dt><dd>Een samenwerking, met een zaak of met een andere maker.</dd>
+    <dt>Draaibon</dt><dd>Het invulblad van deze cursus. Je hele video op één blad, vóór je begint te filmen.</dd>
     <dt>Edits en CapCut</dt><dd>Gratis apps om op je telefoon video’s te knippen en te bewerken.</dd>
     <dt>Exporteren</dt><dd>Je afgewerkte video opslaan tussen je foto’s, zodat je hem kan posten.</dd>
     <dt>Flop</dt><dd>Een video die veel minder bekeken wordt dan je gewone video’s.</dd>
     <dt>Hashtag</dt><dd>Een woord met # ervoor dat zegt waarover je video gaat.</dd>
+    <dt>HDR</dt><dd>Een instelling voor fellere kleuren. Voor TikTok en Instagram zet je ze beter uit.</dd>
     <dt>Hook of startzin</dt><dd>De eerste zin en het eerste beeld, waardoor iemand blijft kijken.</dd>
+    <dt>Inzet</dt><dd>Wat er op het spel staat: een weddenschap, een verwachting of een regel.</dd>
     <dt>Kijkcurve</dt><dd>De lijn in je statistieken die toont hoeveel mensen er op elk moment nog kijken.</dd>
     <dt>Montage</dt><dd>Het knippen en samenvoegen van je beelden, stem en tekst.</dd>
     <dt>Overlay</dt><dd>Een beeld dat bovenop een ander beeld ligt, bijvoorbeeld jij klein in de hoek.</dd>
@@ -268,6 +423,7 @@ Mijn mail:
     <dt>Peppol</dt><dd>Het netwerk waarlangs ondernemingen in België elektronische facturen sturen.</dd>
     <dt>Samenwerker</dt><dd>Iemand die je uitnodigt bij je Reel, zodat die op jullie twee profielen verschijnt.</dd>
     <dt>Selecteren</dt><dd>Eén keer op een filmpje in je montage-app tikken, zodat er een rand rond komt.</dd>
+    <dt>Shotlijst</dt><dd>Een lijstje met wat je gaat filmen, zodat je onderweg niets vergeet.</dd>
     <dt>Shot</dt><dd>Eén stukje film, van starten tot stoppen.</dd>
     <dt>Splitsen</dt><dd>Een stukje film in twee knippen.</dd>
     <dt>Sjabloon</dt><dd>Een voorbeeld dat je als onderlegger gebruikt.</dd>
@@ -276,7 +432,10 @@ Mijn mail:
     <dt>UGC</dt><dd>Filmpjes die jij maakt en die een zaak op haar eigen kanaal zet.</dd>
     <dt>Uitschieter</dt><dd>Een video die veel beter loopt dan normaal voor dat account.</dd>
     <dt>Voice-over of spraak</dt><dd>Je stem, die je achteraf onder je beelden zet.</dd>
+    <dt>Vaste vraag</dt><dd>De vraag die in elke aflevering van je reeks terugkomt.</dd>
+    <dt>Veilige zone</dt><dd>Het deel van je scherm waar geen knoppen of bijschriften over je tekst komen.</dd>
     <dt>Watermerk</dt><dd>Het logo van een app dat in je video staat.</dd>
+    <dt>Wending</dt><dd>Het moment waarop het anders loopt dan verwacht. Vaak begint het met “maar toen”.</dd>
     <dt>1080p en 4K</dt><dd>Hoe scherp je video is. 1080p is goed genoeg. 4K is scherper maar neemt veel meer plaats in.</dd>
     <dt>9:16</dt><dd>De vorm van een staand telefoonscherm.</dd>
   </dl>
@@ -296,20 +455,11 @@ Mijn mail:
   <ul>
     <li><strong>Stevig:</strong> wat TikTok en Instagram zelf zeggen over hun aanbevelingen, en de Belgische regels.</li>
     <li><strong>Een aanwijzing:</strong> cijfers van Buffer en Socialinsider. Dat zijn grote analyses, maar ze tonen een verband, geen oorzaak, en vaak gaat het om merken.</li>
-    <li><strong>Ons advies:</strong> de opbouw van het plan, de reeksen, de startzinnen, de scripts, de voorbeelden en de vuistregels bij een flop. Ella en Sam zijn verzonnen. Test ze op je eigen account.</li>
+    <li><strong>Ons advies:</strong> de opbouw van het plan, de reeksen, de startzinnen, de scripts, de voorbeelden en de vuistregels bij een flop. Ella, Sam, Jonas en Dries zijn verzonnen. Test ze op je eigen account.</li>
   </ul>
   <p>De bronnen staan per les onderaan, bij “Bronnen bij deze les”.</p>
-  <h2>Meer kijken en luisteren</h2>
-  <p>Niet nodig om de cursus af te maken. Alles is gratis. De meeste makers verkopen ook iets: neem de tips mee en laat de aanbieding liggen.</p>
-  <ul class="videos">
-    <li><a href="https://www.youtube.com/watch?v=IAoYtPntmiE" target="_blank" rel="noopener">Authenticiteit als groeistrategie</a><p>Content creator Wissam over dicht bij jezelf blijven.</p><p class="meta">BrandBabes-podcast, Nederlands, 61 min</p></li>
-    <li><a href="https://www.youtube.com/watch?v=DU5LYUSmCXc" target="_blank" rel="noopener">Hoe maak je Instagram Reels in 2026?</a><p>Alle knoppen van Reels.</p><p class="meta">Dieuwke, Nederlands, 18 min</p></li>
-    <li><a href="https://www.youtube.com/watch?v=CiwUx476Guw" target="_blank" rel="noopener">Voice over and mini vlog Reels</a><p>Brede, halve en close shots, met je stem eronder.</p><p class="meta">Vanessa Lau, Engels, 22 min</p></li>
-    <li><a href="https://www.youtube.com/watch?v=KU_ymPiHUJ8" target="_blank" rel="noopener">How to start a food review channel</a><p>Een voormalige restauranthouder over eerlijk blijven.</p><p class="meta">The Ken Walker Show, Engels, 11 min</p></li>
-    <li><a href="https://www.youtube.com/watch?v=As7abwNhG7Y" target="_blank" rel="noopener">Shorts genius shares everything she knows</a><p>Dieper over eerste beelden en kijkcurves.</p><p class="meta">Jay Clouse met Jenny Hoyos, Engels, 38 min</p></li>
-    <li><a href="https://www.youtube.com/watch?v=TKDWEXIgQYk" target="_blank" rel="noopener">You’re gonna get brand deals in 2026</a><p>Drie merken kiezen en er eerst gratis over posten.</p><p class="meta">Katie Steckly, Engels, 16 min</p></li>
-    <li><a href="https://www.tiktok.com/creator-academy/" target="_blank" rel="noopener">TikTok Creator Academy</a> en <a href="https://creators.instagram.com/" target="_blank" rel="noopener">Instagram for Creators</a><p>Gratis lessen van de platforms zelf.</p></li>
-  </ul>
+  <h2>Over de video’s</h2>
+  <p>De fragmenten zijn van andere makers, die niets met deze cursus te maken hebben. Ze staan vrij op YouTube en waren in december 2026 beschikbaar. Onze uitleg erbij is onze eigen lezing, geen uitspraak van de maker. Druk je op afspelen, dan laadt YouTube in deze pagina. Vind je een video fijn, volg de maker dan.</p>
   <h2>Verder lezen over onderzoek</h2>
   <ul>
     <li><a href="https://journals.sagepub.com/doi/10.1509/jmr.10.0353" target="_blank" rel="noopener">Berger en Milkman (2012)</a>: mensen delen vooral wat hen opwindt of verwondert, wat nuttig is en wat verrast.</li>
