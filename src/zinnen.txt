@@ -212,19 +212,18 @@ Ik zeg niets. Luister.
 Vijf minuten doen alsof ik de kaart lees.
 Dit hoor je om [uur] in [stad].
 Ze kennen hier mijn bestelling. Dat is geen goed teken.
-Stap 1: niet naar de prijs kijken.
+Ik had op de prijs moeten kijken.
 Hij verstond mij niet. Ik kreeg iets beters.
 Nog [aantal] mensen voor mij.
 Eén bord, één stoel, geen haast.
 Ik kwam voor vijf minuten.
-Volgorde: ruiken, twijfelen, bestellen.
+Hij onthield mijn bestelling. Ik was er één keer geweest.
 Niemand praat hier. Daarom kom ik.
-Kijk niet naar het bord. Kijk naar zijn gezicht.
 Ik deed alsof ik een bericht kreeg.
 De stoel tegenover mij bleef leeg. Eindelijk.
 Regel: ik mag pas bestellen als ik de geur herken.
 Vandaag: alleen. Budget: €[bedrag].
-De koffie is €[bedrag]. De wifi is het echte menu.
+Ik vroeg of het vrij was. Het was altijd vrij.
 Niet op de kaart. Wel op tafel.
 Ik heb hier een uur gezeten. Niemand vroeg iets.
 Ik zei “jij ook” tegen de ober. Hij wenste mij smakelijk.
@@ -232,3 +231,16 @@ Er wordt hier nog met een belletje besteld.
 Ik at sneller omdat niemand keek.
 Ik schrijf op wat ik hoor.
 Bestellen zonder te praten. Poging 1.
+# Met kinderen
+De kleinste zegt rood.
+Drie keer groen. Dat gebeurt nooit.
+We waren er twaalf minuten. Dat was genoeg.
+Hij wou alleen de roltrap.
+€[bedrag] inkom. Ze speelden met een stok.
+Zij kozen het restaurant. Er was een glijbaan.
+De frietjes waren op vóór wij zaten.
+Iedereen nat. Niemand kwaad.
+Hier passen twee buggy’s naast elkaar. Bijna nergens anders.
+De oudste zegt dat hij hier te oud voor is. Kijk naar zijn schoenen.
+We vergaten de reservekleren. Dus.
+Stemmen met steentjes. Eén steen is verdwenen.

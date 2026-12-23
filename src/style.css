@@ -421,3 +421,7 @@ figure.montage:has(.tijdbeeld){display:block}
 .zinnen li[data-b]{flex-wrap:wrap}
 .zinnen li[data-b]::after{content:attr(data-b);flex-basis:100%;font-size:1rem;color:var(--grijs,#474c74);margin-top:-.6rem}
 .zinnen li[data-b] span{flex:1 1 0;min-width:0}
+
+.uit{display:none}
+#bonform.drie.gezin label.gez{display:block}
+#meetregel tbody th{white-space:normal;min-width:14rem}

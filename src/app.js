@@ -24,6 +24,7 @@
     var dw=doel&&doel.closest('.deel.weg');if(dw){dw._open=true;delen()}
     for(var o=doel&&doel.parentElement;o&&o!==b;o=o.parentElement)if(o.tagName==='DETAILS')o.open=true;
     if(doel&&doel.tagName==='DETAILS')doel.open=true;
+    var du=doel&&doel.closest('[data-alleen].uit');if(du)du.classList.remove('uit');
     bladen.forEach(function(x){x.classList.toggle('open',x===b)});
     $$('.nav-lijst a').forEach(function(a){if(a.getAttribute('href')==='#'+b.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
     nav.classList.remove('open');mk.setAttribute('aria-expanded','false');
@@ -69,6 +70,7 @@
   var toonalles={};
   function delen(){
     $$('.nav li[data-niet]').forEach(function(x){x.hidden=!!S.route&&(' '+x.dataset.niet+' ').indexOf(' '+S.route+' ')>-1});
+    $$('[data-alleen]').forEach(function(x){x.classList.toggle('uit',!!S.route&&(' '+x.dataset.alleen+' ').indexOf(' '+S.route+' ')<0)});
     bladen.forEach(function(b){var D=$$('.deel',b);if(!D.length)return;var weg=[];
       D.forEach(function(x){var n=!!S.route&&!toonalles[b.id]&&!x._open&&(' '+x.dataset.niet+' ').indexOf(' '+S.route+' ')>-1;x.classList.toggle('weg',n);if(n&&weg.indexOf(x.dataset.t)<0)weg.push(x.dataset.t)});
       var N=$('.weg-nota',b);if(!N){N=d.createElement('div');N.className='weg-nota';N.innerHTML='<p></p><button type="button" class="knop licht klein"></button>';b.insertBefore(N,$('.verder',b));$('button',N).onclick=function(){toonalles[b.id]=!toonalles[b.id];delen();if(!toonalles[b.id])N.scrollIntoView({block:'center'})}}
@@ -130,7 +132,7 @@
   [['','Alles']].concat(zg.map(function(g){var n=$('h2',g).textContent;return[n,n]})).forEach(function(x){var b=d.createElement('button');b.type='button';b.textContent=x[1];b.dataset.z=x[0];b.onclick=function(){zsoort=x[0];zfilter();zkies()};zf.append(b)});
   function zfilter(){$$('button',zf).forEach(function(b){b.setAttribute('aria-pressed',b.dataset.z===zsoort)});zg.forEach(function(g){g.hidden=!!zsoort&&$('h2',g).textContent!==zsoort})}
   function zkies(){var L=$$('.zinnen li span').filter(function(x){return!x.closest('[hidden]')}),u=$('#zinnu'),n;do{n=L[Math.floor(Math.random()*L.length)].textContent}while(n===u.textContent&&L.length>1);u.textContent=n}
-  function zroute(){var g=S.route==='durf'?zg.filter(function(x){return/Zonder gezicht/.test($('h2',x).textContent)})[0]:zg[0];zsoort=g?$('h2',g).textContent:'';zfilter();zkies()}
+  function zroute(){var zoek={durf:/Zonder gezicht/,tijd:/Met kinderen/}[S.route],g=zoek?zg.filter(function(x){return zoek.test($('h2',x).textContent)})[0]:zg[0];zsoort=g?$('h2',g).textContent:'';zfilter();zkies()}
   $('#zinkies').onclick=zkies;
   $('#zinbon').onclick=function(){S.v['b-hook']=$('#zinnu').textContent;bewaar();vul();ververs();location.hash='draaibon';meld('Staat op je draaibon, bij zin 1')};
   $$('[data-kopieer]').forEach(function(b){b.onclick=function(){kopieer(d.getElementById(b.dataset.kopieer).innerText.trim())}});
@@ -166,7 +168,7 @@ var BV=[['b-reeks','Reeks'],['b-plek','Plek'],['b-beeld','Eerste beeld'],['b-hoo
     BV.forEach(function(p){var r=d.createElement('div');r.className='r';var a=d.createElement('dt'),b=d.createElement('dd');a.textContent=p[1];b.textContent=v(p[0])||(p[0]==='b-reeks'?v('r-naam'):'');r.append(a,b);dl.append(r)});
   }
   var bm=$('#bon-mini');
-  function mini(){var m=S.v['b-mini']?S.v['b-mini']==='1':S.route==='techniek';$('#bonform').classList.toggle('drie',m);bm.setAttribute('aria-pressed',m);bm.textContent=m?'Toon alle vakjes':'Toon alleen drie vakjes';return m}
+  function mini(){var m=S.v['b-mini']?S.v['b-mini']==='1':S.route==='techniek'||S.route==='tijd';$('#bonform').classList.toggle('drie',m);$('#bonform').classList.toggle('gezin',S.route==='tijd');bm.setAttribute('aria-pressed',m);bm.textContent=m?'Toon alle vakjes':'Toon alleen drie vakjes';return m}
   bm.onclick=function(){S.v['b-mini']=mini()?'0':'1';bewaar();mini()};
   function bontekst(){return'DRAAIBON '+$('#bon-nr').textContent+'\n'+BV.map(function(p){return p[1]+': '+(v(p[0])||(p[0]==='b-reeks'?v('r-naam'):'')||'-')}).join('\n')}
   $('#bon-kopie').onclick=function(){kopieer(bontekst())};
