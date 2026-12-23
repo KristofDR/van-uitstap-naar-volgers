@@ -23,7 +23,8 @@ nav='<ol>'+''.join(f'<li><a href="#les-{i}"><span class="nr">{i}</span><span>{t}
 body=rd('deel1.html')+rd('deel2.html')+rd('deel3.html')+rd('deel4.html')+rd('proef.html')+rd('groei.html')
 DELEN=[
 (1,'id="scan"','<h2>Wat je bereik kost',niet('stil','verhaal','tijd'),'de videoscan'),
-(2,'Een echte video: samen testen','id="lotte"','durf tijd verhaal techniek','een duo dat samen test'),
+(2,'Een echte video: samen testen','id="steaks"','durf tijd verhaal techniek','een duo dat samen test'),
+(2,'id="steaks"','id="lotte"','durf tijd','twee keer de beste van België'),
 (2,'id="lotte"','<h2>Kies nog niet voor altijd','durf techniek tijd','een reeks van acht afleveringen vergeleken'),
 (2,'<h2>Zet je afleveringen in een slimme','<h2>Zet je profiel klaar','nooit techniek durf tijd','de volgorde van je afleveringen'),
 (3,'id="draad"','Een echte video: rustig',niet('verhaal'),'je archief doorzoeken'),
@@ -60,7 +61,7 @@ DELEN=[
 (7,'id="tijdlive"','<h2>Zo pruts je geen vier',niet('techniek'),'tijdschema voor live vertellen'),
 (7,'<h2>Zo pruts je geen vier','<div class="vel doen">','techniek','tijdschema voor montage met stem achteraf'),
 (8,'<h2>Muziek en trending','<h2>Een bio','nooit techniek tijd','trending geluiden'),
-(8,'<details><summary>En betalen','<h2>Na het posten',niet('stil','verhaal'),'betalen voor bereik'),
+(8,'<details><summary>En betalen','id="eerstepost"',niet('stil','verhaal'),'betalen voor bereik'),
 (8,'Een echte video: een tip van','<div class="vel vb"><h2>Zo eindig','durf tijd nooit verhaal','een kijkerstip wordt een aflevering'),
 (9,'<details><summary>Voor wie verder is','id="dag30"',niet('stil'),'proefreels'),
 (10,'id="koper"','id="regels"','nooit tijd','verkopen, prijzen, offertes en mails. Kom hier terug als je drie video’s hebt waar je trots op bent'),
@@ -79,7 +80,7 @@ groepen=[];
 for r_ in rd('zinnen.txt').splitlines():
     if r_.startswith('# '): groepen.append([r_[2:],[]])
     elif r_.strip(): groepen[-1][1].append(r_.strip())
-zinnen=''.join(f'<div class="zingroep"><h2>{g}</h2><ul class="zinnen">'+''.join(f'<li>{H.escape(z)}</li>' for z in zz)+'</ul></div>' for g,zz in groepen)
+zinnen=''.join(f'<div class="zingroep"><h2>{g}</h2><ul class="zinnen">'+''.join('<li'+(f' data-b="Beeld: {H.escape(z.split(" | ")[1])}"' if ' | ' in z else '')+f'>{H.escape(z.split(" | ")[0])}</li>' for z in zz)+'</ul></div>' for g,zz in groepen)
 lesv={}
 def _yt(m):
     k,t=m[1],m[2]; pre=body[:m.start()]; h=re.findall(r'<h1[^>]*>(.*?)</h1>',pre,re.S); lesv.setdefault(h[-1] if h else 'Start',[]).append((k,t)); return videos.kaart(k,t)

@@ -417,3 +417,7 @@ figure.montage:has(.tijdbeeld){display:block}
 .vel a.knop:not(.licht),.nu-taak a.knop:not(.licht){color:#fff}
 
 .nav li[hidden]{display:none}
+
+.zinnen li[data-b]{flex-wrap:wrap}
+.zinnen li[data-b]::after{content:attr(data-b);flex-basis:100%;font-size:1rem;color:var(--grijs,#474c74);margin-top:-.6rem}
+.zinnen li[data-b] span{flex:1 1 0;min-width:0}

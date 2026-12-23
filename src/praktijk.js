@@ -72,7 +72,7 @@
   const link=(id,t)=>'<a href="#'+id+'">'+t+'</a>';
   const opgave=link('proef','oefenronde'),controle=link('eindcontrole','eindcontrole'), meten=link('cijfercheck','Cijfercheck');
   const wegen={
-    nooit:[0,'Maak de '+link('versie-a','oefenvideo A')+' over je koffie. Alleen voor jezelf. Geen account? Gebruik je gewone camera.','Kies iets dat je wekelijks doet. Bedenk twee vragen, bijvoorbeeld “Opnieuw bestellen?” en “Genoeg voor twee?”','Film vijf korte stukjes per vraag. Begin met wat er op tafel komt.','stappen','In Edits, één stap tegelijk','Doe de '+link('kijkerstest','kijkerstest')+' of lees je tekst zelf na een pauze.'],
+    nooit:[0,'Maak de '+link('versie-a','oefenvideo A')+' over je koffie. Alleen voor jezelf. Geen account? Gebruik je gewone camera.','Kies iets dat je wekelijks doet. Bedenk twee vragen, bijvoorbeeld “Opnieuw bestellen?” en “Genoeg voor twee?”','Vijf filmpjes, met de shotlijst uit les 6.','stappen','In Edits, één stap tegelijk','Lees je tekst morgen nog eens met een fris hoofd.'],
     stil:[0,'Doe de '+link('scan','videoscan')+' met drie oude posts van hetzelfde platform. Pak de zwakste en probeer meteen een nieuw begin in de '+opgave+'. Bewaar beide versies.','Neem je best bekeken onderwerp en bedenk twee vragen voor dezelfde kijker. Vul meteen je bio in.','Film per vraag het bewijs voor je oordeel. Neem van je eerste beeld twee versies op.','gevorderd','knip één uitlegzin weg','Toon je eerste drie seconden aan een buitenstaander. Vraag wat die nu wil weten. Noteer de letterlijke woorden in de '+link('snijtafel','proef')+'.'],
     verhaal:[5,'Kies één oude trip. Zoek een mooi beeld en spreek in wat je de thuisblijvers niet vertelde. Doe de '+opgave+' met dat fragment.','Kies twee vragen voor je archief. Welke vraag past ook bij twee andere reizen?','Zoek per verhaal vijf beelden. Spreek de ontbrekende schakel in.','gevorderd','monteer in je eigen app zoals Jonas','Laat iemand de bekentenis navertellen. Mist die de kern? Schrap de mooiste maar overbodige scène.'],
     techniek:[1,'Maak '+link('versie-a','oefenvideo A')+'. Vertel in één keer wat het kostte, wat je verbaasde en of je teruggaat.','Spreek twee vaste vragen uit. Kies woorden die je ook aan tafel gebruikt.','Gebruik je '+link('opnamekaart','opnamekaart')+' per vraag. Vier keer praten en één stil detail.','live','knip met je oren','Luister zonder te kijken. Versta je de eerste zin en je oordeel? Knip alleen de aanloop weg.'],
@@ -80,7 +80,7 @@
     tijd:[4,'Film je '+link('ontbijt','ontbijt in drie beelden')+'. Al gepost? Gebruik de '+link('scan','videoscan')+' met drie oude posts. Stop na een halfuur.','Kies twee vragen die geen extra uitstap kosten. Bijvoorbeeld “Gaan we terug?” en “Wat betaalden we met vier?”','Volg de '+link('gezinskaart','gezinskaart')+'. Drie beelden per vraag. Geen tijd voor een tweede verhaal? Maak dat thuis met het bonnetje en de brooddoos.','gezin','drie beelden en drie zinnen','Begrijp je de stemming zonder uitleg? Controleer of niemand herkenbaar in beeld komt die dat niet wil.']
   };
   const fases={
-    rustig:'1:init 2:app 3:zoek 5:reeks 7:stem 8:zin 10:bon 12:film12 14:maak1 16:af 18:post1 21:maak2 22:post2 24:film3 26:maak3 27:post3 30:slot',
+    rustig:'1:init 2:mini 4:zoek 6:reeks 7:stem 8:zin 10:bon 12:film12 14:begin 15:pas 17:klaar 19:post1 21:maak2 22:post2 24:film3 26:maak3 27:post3 30:slot',
     gewoon:'1:init 2:zoek 3:reeks 4:stem 5:zin 6:bon 7:film12 8:maak1 9:post1 11:maak2 12:post2 14:film34 15:maak3 16:post3 17:meet 18:maak4 19:post4 21:kies 22:film56 23:samen5 25:samen6 27:top7 29:zaak 30:slot',
     stevig:'1:init 2:zoek 3:reeks 4:stem 5:zin 6:bon 7:film12 8:maak1 9:post1 10:maak2 11:dubbel 13:samen3 14:meet 15:samen4 17:kies 18:film56 19:samen5 20:duo 21:samen6 22:film78 23:samen7 25:samen8 27:top9 29:zaak 30:slot'
   };
@@ -93,15 +93,16 @@
     const taak=arch?({reeks:'stem',stem:'reeks'}[t]||t):t;
     const nr=taak.slice(-1),eerste=r==='nooit',gezin=r==='tijd',stil=r==='durf',live=r==='techniek';
     const mon=link(a[4],'Les 7 · '+a[5]);
-    const samen=link('nakijk','meekijker')+' of '+link('kijkerstest','solotest');
+    const samen=link('nakijk','meekijker')+' of '+link('kijkerstest','test alleen');
     const feedback='Controleer met je '+samen+'. '+a[6];
     const toets=experimenten[v('g-keuze')];
     const proef=typeof toets==='string'?toets:'Herhaal één verbetering. '+link('werkpunt','Kies je proef')+'.';
     const start=+li.dataset.dag;
-    const post=n=>'Doe de '+controle+'. '+(r==='durf'?'Kies zelf wie mag kijken. ':'')+'Post aflevering '+n+'. '+(['','Stel één keuzevraag. Noteer de eerste echte reactie.','Antwoord gericht. Geen reacties? '+link('nulreacties','Probeer dit')+'.','Gebruik één vraag van een kijker of je eigen twijfel voor het vervolg.','Verwijs naar de vorige test.','Zeg welke plek hierna komt.','Vraag wat je volgende keer moet vergelijken.','Nodig een kijker uit om de volgende plek te kiezen.','Noem de volgende test.'][n]||'Vraag welke plek nog ontbreekt.');
+    const bezoek=r==='stil'?' '+link('bezoek','Ga tien minuten op bezoek')+' bij vijf kleine accounts.':'';
+    const post=n=>'Doe de '+controle+'. '+(r==='durf'?'Kies zelf wie mag kijken. ':'')+'Post aflevering '+n+'. '+(['','Stel één keuzevraag. Noteer de eerste echte reactie.','Antwoord gericht. Geen reacties? '+link('nulreacties','Probeer dit')+'.','Gebruik één vraag van een kijker of je eigen twijfel voor het vervolg.','Verwijs naar de vorige test.','Zeg welke plek hierna komt.','Vraag wat je volgende keer moet vergelijken.','Nodig een kijker uit om de volgende plek te kiezen.','Noem de volgende test.'][n]||'Vraag welke plek nog ontbreekt.')+bezoek;
     function filmTaak(nn){
       const wat={12:'1 (A) en 2 (B)',34:'3 (B) en 4 (A)',56:'5 en 6 met je gekozen vraag',78:'7 en 8 met dezelfde vraag',3:'3 met de vraag die vlotter ging'}[nn];
-      if(eerste&&nn==='12')return 'Film alleen voor vraag A. Vijf keer acht seconden: de plek, je verwachting, de eerste hap, wat opviel en je oordeel. Voor B gebruik je thuis dezelfde beelden met een andere vraag.';
+      if(eerste&&nn==='12')return 'Film alleen voor vraag A. Vijf keer acht seconden, met de '+link('shots','shotlijst')+': 1 blikvanger, 2 inzet, 3 moment, 4 wending, 5 oordeel. Voor B gebruik je thuis dezelfde beelden met een andere vraag.';
       if(live)return 'Neem '+wat+' op met de '+link('eenkeer','methode zonder montage')+'. Eén opname per vraag. Hou je aan drie steekwoorden.';
       if(gezin&&nn==='3')return 'Film aflevering 3 in drie beelden. Neem de vraag die vlotter ging. '+link('gezinskaart','Bekijk de kaart')+'.';
       if(stil)return 'Film '+wat+'. '+link('steun','Zet je telefoon stabiel')+' en controleer je kader. '+a[3];
@@ -111,6 +112,17 @@
     const takenlijst={
       init:link('nulmeting','Noteer je startcijfers')+'. '+a[1]+(!rust&&r==='nooit'?' '+link('installeren','Installeer Edits.'):''),
       app:eerste?link('account','Maak je TikTok-profiel')+' als dat nog nodig is. '+link('installeren','Installeer Instagram en Edits')+'. Controleer op je profiel of je oefenvideo privé staat.':arch?'Zet je gekozen beelden in één map.':r==='stil'?'Bewaar je oude versie en noteer de kijktijd.':link('installeren','Installeer je montage-app')+'. Al klaar? Open een proefproject.',
+      mini:live?'Kijk je oefenvideo terug. '+link('zelffilmen','Zet je recht')+' en neem hem één keer opnieuw op. Dat is meteen je eerste afgewerkte video.':
+        arch?'Zet vijf archiefbeelden achter elkaar, tien seconden samen, en exporteer staand. Je gekozen beelden zet je in één map.':
+        r==='stil'?'Maak de herwerkte versie van je zwakste video af. Zelfde beelden, nieuwe volgorde. Exporteer.':
+        (eerste?link('account','Maak je TikTok-profiel')+' als dat nog nodig is. ':'')+link('installeren','Installeer Edits')+' en maak je '+link('mini','eerste montage van tien seconden')+'.'+(stil?' Alleen handen in beeld, en je post niets.':''),
+      begin:live?link('eenkeer','Les 7 · zonder montage')+'. Kijk je opnames terug en kies per vraag de levendigste. Klaar voor vandaag.':
+        arch?'Spreek aflevering 1 in. Leg je stem op een lege tijdlijn, zonder beeld. Hoor je al een verhaal?':
+        mon+'. Alleen '+(gezin?'stap 1 en 2':stil?'stap 1 tot 3':'stap 1 tot 3')+(gezin?': je drie filmpjes in volgorde, wiebelen eraf.':stil?': filmpjes in volgorde, knippen, per filmpje één geluid.':': filmpjes in volgorde van hun nummer, grof knippen, inspreken. Rommelig mag.')+' Stop dan.',
+      pas:live?'Zet je eerste zin als tekst in beeld. Hoogstens acht woorden. Meer niet.':
+        arch?'Leg je beelden onder je stem. Schrap het mooiste beeld dat niets vertelt.':
+        mon+'. '+(gezin?'Stap 3: spreek je drie zinnen in, als het stil is in huis.':stil?'Stap 4 en 5: één zin per filmpje, altijd op dezelfde plaats.':'Alleen stap 4. Leg je scherm naast de tekening van de tijdlijn. Klopt het bij drie van de vijf zinnen, dan is het goed genoeg.'),
+      klaar:(live?'Exporteer. ':arch?'Haal de muziek weg vóór je laatste zin. Exporteer. ':mon+'. '+(gezin?'Stap 4 en 5':stil?'Stap 6 en 7':'Stap 5, 6 en 8')+', dan is hij af. ')+link('ijken','IJk je oog')+' op drie echte video’s. '+feedback,
       zoek:rust?link('lokaal','Les 1 · kies je plek')+'. Bekijk één voorbeeld. Noteer voor wie die plek nu interessant is.':link('lokaal','Les 1 · kies je plek')+'. Doe het '+link('kijkonderzoek','kijkonderzoek')+' met drie lokale video’s. Bewaar één onbeantwoorde vraag.',
       reeks:link('belofte','Les 2 · je reeks')+' · '+a[2],
       stem:link(arch?'draad':'interview','Les 3 · je stem')+' · '+(arch?'Zoek de '+link('draad','draad in je archief')+'. Schrijf de bekentenis letterlijk op.':r==='durf'?'Schrijf de zin die je naar een vriend zou sturen. Gebruik hem als tekst.':'Vertel wat je tegenviel. Bewaar één zin die je nergens anders hoort.'),
@@ -137,8 +149,8 @@
       const werk=live?link('eenkeer','Les 7 · zonder montage')+' · Kijk opname '+nr+' terug. '+(['','Begint je eerste zin meteen?','Is je oordeel helder?','Lees je de tekst zonder geluid?'][nr]||vaardigheid[nr]):'Aflevering '+nr+'. '+mon+'. '+vaardigheid[nr];
       return werk+' '+(nr==='1'&&!rust?link('ijken','IJk je oog')+' op drie echte video’s. ':'')+(nr==='3'||(nr==='1'&&!rust)?feedback+' ':'')+(taak.startsWith('samen')?post(nr):'')
     }
-    if(taak.startsWith('post'))return (nr==='1'?link('plaatsen','Les 8 · zo post je')+'. ':'')+post(nr);
-    if(taak.startsWith('top'))return 'Maak je tussenstand met oude beelden. '+(nr==='7'?proef+' '+link('resultaten','Meet 6 na 48 uur')+'. ':'')+'Doe de '+controle+'. Post aflevering '+nr+' en kondig de volgende test aan.';
+    if(taak.startsWith('post'))return (nr==='1'?link('plaatsen','Les 8 · zo post je')+'. ':'')+post(nr)+(nr==='1'?' '+link('eerstepost','Lees wat je nu mag verwachten')+'.':'');
+    if(taak.startsWith('top'))return (nr==='7'?'Maak een variant op je beste video, met beelden die je al hebt. ':'Maak je tussenstand met oude beelden. ')+(nr==='7'?proef+' '+link('resultaten','Meet 6 na 48 uur')+'. ':'')+'Doe de '+controle+'. Post aflevering '+nr+' en kondig de volgende test aan.';
     return takenlijst[taak]||li.basis
   }
   function zetTaken(wissel=true){

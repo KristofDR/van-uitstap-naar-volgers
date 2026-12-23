@@ -233,18 +233,20 @@ var BV=[['b-reeks','Reeks'],['b-plek','Plek'],['b-beeld','Eerste beeld'],['b-hoo
       var fr=t.createTFoot().insertRow();['Mediaan per kolom',fmt(M.views)].concat(CM.map(function(x){return fmt(M[x[0]])}),['']).forEach(function(x){var c=d.createElement('th');c.textContent=x;fr.append(c)});
       w.append(t);u.append(w);
       var p=d.createElement('p');
-      const laatste=L[L.length-1],klein=laatste.views<500;
+      const laatste=L[L.length-1],drie=L.slice(-3),samen=drie.reduce((n,o)=>n+o.views,0),klein=samen<1500;
+      const tel=k=>drie.some(o=>o[k]==null)?null:drie.reduce((n,o)=>n+o[k],0)/samen*1000;
       const meting=o=>{
         const m=maten(o);
         return [m.kijk,m.tijd,m.stuur==null||m.bewaard==null?null:m.stuur+m.bewaard,m.react,m.volg]
       };
-      const waarden=meting(laatste),oud=L.slice(0,-1);
+      const w5=meting(laatste),dv=tel('stuur'),bw=tel('bewaard');
+      const waarden=[w5[0],w5[1],dv==null||bw==null?null:dv+bw,tel('react'),tel('volg')],oud=L.slice(0,-1);
       const namen=['je begin','je midden','doorsturen en bewaren','reacties','volgers'];
       const ingreep=['Begin met je sterkste beeld. Test twee versies zonder geluid.','Verplaats de wending naar het midden. Haal de uitleg ervoor weg.','Voeg één bruikbaar detail toe, zoals de totaalprijs voor twee.','Vervang “Wat denk jij?” door een echte keuze. Verwerk een antwoord in de volgende video.','Laat in je laatste beeld zien wat je volgende test wordt.'];
       const doelen=['proef','les-5','les-1','nulreacties','les-2'];
       const nul=med(L.slice(0,3).map(o=>o.views));
       const basis=[35,laatste.duur>30?30:40,5,3,2];
-      const kleinTekst=klein?' Onder 500 weergaven gebruiken we enkel de eerste twee vragen.':'';
+      const kleinTekst=klein&&L.length>3?' Je laatste drie video’s haalden samen '+fmt(samen)+' weergaven. Onder 1.500 zeggen reacties en volgers nog niets, dus vraag 3 tot 5 slaan we over.':'';
       const noot=d.createElement('a');noot.href='#klein';noot.textContent='Bekijk het oefenvoorbeeld en leg je test vast.';
       let actie=-1;
       if(L.length<3)p.textContent='Nog '+(3-L.length)+' te gaan voor je nulmeting. Noteer na 48 uur wat je vindt. Ontbreekt een cijfer? Laat het leeg.';
