@@ -1,0 +1,30 @@
+l=lambda n,t=None:f'<a href="#les-{n}">{t or "les "+str(n)}</a>'
+bon='<a href="#draaibon">draaibon</a>'; cc='<a href="#les-9">Cijfercheck</a>'
+kt='Doe de <a href="#kijkerstest">kijkerstest</a>. Dat ene blok uit les 9 kan je los lezen.'
+PLAN={
+'rustig':('Rustig tempo: 3 afleveringen, minder dan 3 uur per week',[
+ ('Week 1: beginnen',[(1,30,'Maak je <a href="#dag1">oefenvideo</a>, versie A of C.'),(3,40,f'Lees {l(1)} en ontleed <a href="#kijkonderzoek">drie video’s</a> van anderen.'),(5,60,f'Lees {l(2)}: kies je reeks en drie afleveringen.'),(7,30,f'Lees {l(3)} en interview jezelf.')]),
+ ('Week 2: je eerste aflevering filmen',[(8,35,f'Lees {l(4)} en schrijf je beginnen.'),(10,50,f'Lees {l(5)} en vul twee <a href="#draaibon">draaibonnen</a> in voor dezelfde uitstap.'),(12,25,f'Lees {l(6)}. Uitstap 1: film twee keer vijf filmpjes, voor aflevering 1 en 2.'),(14,55,f'Lees {l(7)} en kies jouw manier van monteren. Werk drie kwartier en stop waar je bent.')]),
+ ('Week 3: afwerken en posten',[(16,45,'Werk je montage af en exporteer. Stuur ze naar je <a href="#nakijk">meekijker</a>, of doe de <a href="#kijkerstest">test alleen</a>.'),(18,40,f'Lees {l(8)}. Post aflevering 1 en antwoord een kwartier.'),(21,60,'Monteer aflevering 2 op dezelfde manier. In twee keer mag ook.')]),
+ ('Week 4: nog een keer, en vlotter',[(22,20,'Post aflevering 2 en antwoord.'),(24,20,f'Vul een {bon} in en ga op uitstap 2. Film aflevering 3, met je tweede vaste vraag.'),(26,65,'Monteer aflevering 3. Laat je <a href="#nakijk">meekijker</a> opnieuw kijken.'),(27,20,'Post aflevering 3 en antwoord.'),(30,35,f'Lees {l(9)}, vul je cijfers in en kies je vaste vraag. Bewaar {l(10)} voor als je drie video’s hebt waar je trots op bent.')])]),
+'gewoon':('Gewoon tempo: 7 afleveringen, 4 tot 6 uur per week',[
+ ('Week 1: uitzoeken en filmen',[(1,30,'Maak je <a href="#dag1">oefenvideo</a>, of doe de <a href="#scan">videoscan</a> als je al post.'),(2,55,f'Lees {l(1)} en doe je <a href="#kijkonderzoek">kijkonderzoek</a>.'),(3,60,f'Lees {l(2)}: kies je reeks en twee vaste vragen.'),(4,30,f'Lees {l(3)} en interview jezelf.'),(5,35,f'Lees {l(4)} en schrijf je beginnen.'),(6,50,f'Lees {l(5)} en vul twee <a href="#draaibon">draaibonnen</a> in met vaste vraag A.'),(7,30,f'Lees {l(6)}. Uitstap 1: film aflevering 1 en 2.')]),
+ ('Week 2: online',[(8,100,f'Lees {l(7)} en monteer aflevering 1.'),(9,45,f'Laat je <a href="#nakijk">meekijker</a> kijken. Lees {l(8)}, post aflevering 1 en antwoord.'),(11,75,'Monteer aflevering 2.'),(12,20,'Post aflevering 2 en antwoord.'),(14,35,f'Uitstap 2, een goedkope. Film aflevering 3 en 4 met vaste vraag B.')]),
+ ('Week 3: vergelijken',[(15,80,'Monteer aflevering 3. Laat je <a href="#nakijk">meekijker</a> opnieuw kijken.'),(16,20,'Post aflevering 3 en antwoord.'),(17,30,f'Lees {l(9)} en vul je eerste cijfers in. Verander nog niets.'),(18,75,'Monteer aflevering 4.'),(19,20,'Post aflevering 4 en antwoord.'),(21,30,f'{cc}. Kies voorlopig één vaste vraag, en één ding dat je verandert. Pin je drie beste video’s vast.')]),
+ ('Week 4: herhalen wat werkt',[(22,35,'Uitstap 3. Film een plek uit de reacties en een variant op je beste video.'),(23,90,'Monteer en post aflevering 5.'),(25,90,'Monteer en post aflevering 6.'),(27,60,'Maak en post aflevering 7: je tussenstand, met beelden die je al hebt.'),(29,60,f'Lees {l(10)}. Heb je drie sterke video’s, begin dan aan je portfolio en je eerste mail. Anders later.'),(30,30,f'{cc} en <a href="#dag30">vier mogelijke antwoorden</a>.')])]),
+'stevig':('Stevig tempo: 10 afleveringen, 5 tot 8 uur per week',[
+ ('Week 1: uitzoeken en filmen',[(1,30,'Maak je <a href="#dag1">oefenvideo</a>, versie B, of doe de <a href="#scan">videoscan</a>.'),(2,55,f'Lees {l(1)} en doe je <a href="#kijkonderzoek">kijkonderzoek</a>.'),(3,60,f'Lees {l(2)}: kies je reeks en twee vaste vragen.'),(4,30,f'Lees {l(3)} en interview jezelf.'),(5,35,f'Lees {l(4)} en schrijf je beginnen.'),(6,50,f'Lees {l(5)} en vul twee <a href="#draaibon">draaibonnen</a> in met vaste vraag A.'),(7,30,f'Lees {l(6)}. Uitstap 1: film aflevering 1 en 2.')]),
+ ('Week 2: online',[(8,100,f'Lees {l(7)} en monteer aflevering 1.'),(9,45,f'Laat je <a href="#nakijk">meekijker</a> kijken. Lees {l(8)}, post aflevering 1 en antwoord.'),(10,75,'Monteer aflevering 2.'),(11,55,'Post aflevering 2. Uitstap 2, een goedkope: film aflevering 3 en 4 met vaste vraag B.'),(13,90,'Monteer en post aflevering 3.'),(14,45,f'Lees {l(9)}, vul de cijfers van aflevering 1 en 2 in en laat je meekijker opnieuw kijken.')]),
+ ('Week 3: kiezen',[(15,90,'Monteer en post aflevering 4.'),(17,20,f'{cc}. Kies voorlopig één vaste vraag, en één ding dat je verandert.'),(18,30,'Uitstap 3, een goedkope. Film aflevering 5 en 6.'),(19,90,'Monteer en post aflevering 5. Pin je drie beste video’s vast.'),(20,15,'Vraag een andere kleine maker voor een gezamenlijke aflevering.'),(21,90,'Monteer en post aflevering 6.')]),
+ ('Week 4: herhalen wat werkt',[(22,35,'Uitstap 4. Film aflevering 7 en 8, met een variant op je beste video.'),(23,90,'Monteer en post aflevering 7.'),(25,90,'Monteer en post aflevering 8.'),(26,90,'Uitstap 5, een goedkope. Film, monteer en post aflevering 9.'),(28,60,'Maak en post aflevering 10: je tussenstand, met beelden die je al hebt.'),(29,60,f'Lees {l(10)}. Heb je drie sterke video’s, begin dan aan je portfolio en je eerste mail.'),(30,30,f'{cc} en <a href="#dag30">vier mogelijke antwoorden</a>.')])])}
+def plan():
+    o=''
+    for k,(titel,weken) in PLAN.items():
+        o+=f'<div class="tempo" data-tempo="{k}"><h2>{titel}</h2>'
+        for w,(wt,dagen) in enumerate(weken):
+            tot=sum(d[1] for d in dagen); u=f'{tot//60} uur'+(f' en {tot%60} minuten' if tot%60 else '')
+            o+=f'<div class="week"><h3>{wt}</h3><p class="meta">ongeveer {u}, zonder de uitstap zelf</p><ul class="vinklijst">'
+            for d,m,t in dagen: o+=f'<li data-dag="{d}"><label><input type="checkbox" id="pl-{k}-{d}"><span><span class="dag">Dag {d}</span> <span class="taak">{t}</span> <span class="meta">{m} min</span></span></label></li>'
+            o+='</ul></div>'
+        o+='</div>'
+    return o

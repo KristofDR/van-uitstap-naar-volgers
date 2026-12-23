@@ -1,0 +1,320 @@
+<section class="blad" id="plan">
+  <h1>Mijn plan van 30 dagen</h1>
+  <p class="inleiding">Kies je tempo en je startdag. Mis je een dag, schuif dan alles op. Haal niets in.</p>
+  <div class="vel doen js-only">
+    <div class="filters" id="tempokeuze" role="group" aria-label="Kies je tempo" style="margin-top:0">
+      <button type="button" data-t="rustig">Rustig, 3 afleveringen</button><button type="button" data-t="gewoon">Gewoon, 7</button><button type="button" data-t="stevig">Stevig, 10</button></div>
+    <div class="velden"><label>Ik begin op<input type="date" id="startdatum"></label></div>
+    <div class="knoppen"><button type="button" class="knop licht" id="agenda">Zet in mijn agenda</button></div>
+    <p class="bron">Je krijgt een agendabestand voor iPhone, Google Agenda of Outlook. Tik erop om de taken toe te voegen.</p>
+    <p id="planstand" aria-live="polite" style="margin-bottom:0"></p>
+  </div>
+  %PLAN%
+  <p><strong>Elke week, naast het plan:</strong> drie keer tien minuten op bezoek bij accounts uit je streek (<a href="#nulreacties">les 8</a>). In het rustige tempo volstaat één keer.</p>
+  <div class="vel vb" id="herstart">
+    <h2>Herstartkaart: week gemist?</h2>
+    <p>Ziek kind, late shift, geen goesting: het gebeurt iedereen. Je hoeft niets uit te leggen aan je kijkers en niets in te halen. Doe dit, in dertig minuten:</p>
+    <ol>
+      <li>Zoek drie oude filmpjes die je nog niet gebruikte: eten, een plek, je eigen handen.</li>
+      <li>Zet er drie zinnen tekst op die gewoon waar zijn. Bijvoorbeeld: “Deze week: geen uitstap.” “Wel dit teruggevonden.” “Waar moet ik naartoe zodra het weer lukt?”</li>
+      <li>Post. Zet daarna je startdag hierboven een week later en ga verder waar je was. Taken die al in je agenda staan, sleep je gewoon door.</li>
+    </ol>
+    <p><strong>Drie weken of langer weg?</strong> Begin niet opnieuw. Maak één video van 25 seconden met wat er in je keuken staat, met je oude vaste vraag. Lukt die, neem dan het rustige tempo vanaf week 3. Lukt die niet, dan heb je nu iets anders nodig dan een cursus, en dat is ook goed. Je reeks loopt niet weg.</p>
+    <p>Heb je net een goede week, monteer dan één video extra en post hem nog niet. Dat is je reserve voor de volgende slechte week.</p>
+  </div>
+  <p>Aan het einde? Ga naar <a href="#dag30">dag 30: vier mogelijke antwoorden</a>.</p>
+</section>
+
+<section class="blad js-only" id="bord">
+  <h1>Planbord</h1>
+  <p class="inleiding">Al je video’s op één plek, van los idee tot gepost.</p>
+  <form id="bordform" class="bordform"><label>Nieuw idee<input type="text" id="bordin" autocomplete="off" placeholder="Frituur met papa, zonder saus"></label><button class="knop">Voeg toe</button></form>
+  <div class="bord" id="bordkol"></div>
+  <div class="knoppen"><button type="button" class="knop licht" id="bordcsv">Download voor Notion of Excel (CSV)</button></div>
+  <details><summary>Zo zet je dit bord in Notion</summary><ol>
+    <li>Download het CSV-bestand en open Notion op een computer. Op je telefoon lukt importeren niet.</li>
+    <li>Ga naar <strong>Instellingen</strong>, <strong>Importeren</strong>, <strong>CSV</strong> en kies het bestand.</li>
+    <li>Verander de eigenschap <strong>Status</strong> in het type <em>Selecteren</em>. Voeg een weergave <strong>Bord</strong> toe en groepeer op Status.</li></ol>
+    <p>Dit bord hier en je Notion-bord blijven daarna twee aparte dingen. Kies er één.</p></details>
+</section>
+
+<section class="blad js-only" id="draaibon">
+  <h1>Draaibon</h1>
+  <p class="inleiding">Een invulblad waarop je hele video past. Het eerste deel vul je in vóór je vertrekt, het tweede erna.</p>
+  <div class="planner">
+    <form onsubmit="return false">
+      <h2 style="margin-top:0">Voor je vertrekt</h2>
+      <div class="velden">
+        <label>Aflevering<input type="text" inputmode="numeric" data-v="b-nr" placeholder="1"></label>
+        <label>Reeks<input type="text" data-v="b-reeks" placeholder="Zou ik teruggaan?"></label>
+        <label class="breed">Plek of activiteit<input type="text" data-v="b-plek" placeholder="Ramenbar aan de Vrijdagmarkt"></label>
+        <label class="breed">Verwachting, weddenschap of regel<span class="hint">Wat kan er mislukken?</span><input type="text" data-v="b-inzet"></label>
+        <label class="breed">Eerste beeld<span class="hint">Wat gebeurt er in seconde nul?</span><input type="text" data-v="b-beeld"></label>
+        <label class="breed">Eerste zin<span class="hint">Inspiratie nodig? Kijk bij de <a href="#startzinnen">startzinnen</a>.</span><input type="text" data-v="b-hook"></label>
+        <label class="breed">Reactievraag<span class="hint">Te beantwoorden in drie woorden.</span><input type="text" data-v="b-vraag"></label>
+        <label class="breed">Wie stuurt dit naar wie?<input type="text" data-v="b-stuur"></label>
+      </div>
+      <h2>Achteraf</h2>
+      <div class="velden">
+        <label class="breed">Drie momenten<textarea data-v="b-momenten"></textarea></label>
+        <label class="breed">Wending<span class="hint">Maar toen…</span><input type="text" data-v="b-wending"></label>
+        <label class="breed">Wat ik er écht van vind<span class="hint">Zoals je het tegen een vriend zegt.</span><textarea data-v="b-mening"></textarea></label>
+        <label class="breed">Oordeel<input type="text" data-v="b-oordeel"></label>
+        <label class="breed">Tekst in beeld<span class="hint">Hoogstens acht woorden.</span><input type="text" data-v="b-tekst"></label>
+      </div>
+    </form>
+    <aside aria-label="Jouw draaibon">
+      <div class="stapeltje"><div class="bon"><div class="bon-kop"><span class="bon-titel">Draaibon</span><span class="bon-nr" id="bon-nr">Nr. 1</span></div><dl id="bon-dl"></dl></div></div>
+      <div class="knoppen"><button type="button" class="knop" id="bon-bewaar">Bewaar en begin een nieuwe</button><button type="button" class="knop licht" id="bon-kopie">Kopieer als tekst</button><button type="button" class="knop licht" id="bon-print">Print</button></div>
+    </aside>
+  </div>
+  <div id="bewaard" hidden><h2>Bewaarde draaibonnen</h2><ul class="videos" id="bonnenlijst"></ul></div>
+</section>
+
+<section class="blad" id="startzinnen">
+  <h1>Startzinnen</h1>
+  <p class="inleiding">%AANTAL% beginnen om nooit meer te starten met “euh, ik ga een video maken”.</p>
+  <p>Gebruik ze als <strong>startmotor, niet als kopie</strong>. Kies er één die op jouw uitstap lijkt, vervang alles door wat jij echt zag of hoorde, en je hebt je eigen zin. Begin met de beste twintig. De rest is er voor dagen zonder inspiratie.</p>
+  <details><summary>Waarom werken ze? Zes patronen om je eigen zin te maken</summary><div class="tabel"><table class="stapel"><thead><tr><th scope="col">Patroon</th><th scope="col">Zo bouw je het</th><th scope="col">Drie keer anders</th></tr></thead><tbody>
+    <tr><th scope="row">Feit, dan twijfel</th><td data-k="Bouw">Een getal of feit, en één kort woord dat je mening verraadt</td><td data-k="Anders">“€19 voor lasagne. Oké.” / “Vier graden. Vrijwillig.” / “Zes tafels. Voor heel Gent.”</td></tr>
+    <tr><th scope="row">Iemand reageert</th><td data-k="Bouw">Wat een ander deed of zei, zonder uitleg</td><td data-k="Anders">“Ze legde er ongevraagd een lepel bij.” / “De begeleider zuchtte.” / “Mama legde haar vork neer.”</td></tr>
+    <tr><th scope="row">Bekentenis</th><td data-k="Bouw">Iets waar je je een beetje voor schaamt</td><td data-k="Anders">“Ik ben ingehaald door kinderen.” / “Ik heb gesnurkt.” / “Ik deed alsof ik een bericht kreeg.”</td></tr>
+    <tr><th scope="row">Verwachting die breekt</th><td data-k="Bouw">Wat je dacht, en één woord dat het omdraait</td><td data-k="Anders">“Ik kwam ontspannen. Toen zag ik het bad.” / “Vijf minuten, zei ik.” / “Van buiten: nee.”</td></tr>
+    <tr><th scope="row">Er staat iets op het spel</th><td data-k="Bouw">Wie verliest wat?</td><td data-k="Anders">“Wie eerst uitligt, betaalt.” / “Zit papa mis, dan is het dessert voor hem.” / “Mijn nummer één kan vandaag vallen.”</td></tr>
+    <tr><th scope="row">Eén vreemd detail</th><td data-k="Bouw">Het ding dat je aan iedereen zou vertellen</td><td data-k="Anders">“De kok roept je naam.” / “Je krijgt hier een schort voor de soep.” / “Er is geen menukaart.”</td></tr>
+  </tbody></table></div></details>
+  <div class="vel vb">
+    <div class="js-only"><div class="uitvoer groot" id="zinnu" aria-live="polite"></div>
+      <div class="knoppen"><button type="button" class="knop" id="zinkies">Geef mij er één</button><button type="button" class="knop licht" id="zinbon">Zet op mijn draaibon</button></div>
+      <div class="filters" id="zinfilter" role="group" aria-label="Kies een soort"></div></div>
+    %ZINNEN%
+  </div>
+</section>
+
+<section class="blad" id="sparring">
+  <h1>Sparringpartner</h1>
+  <p class="inleiding">Geen coach naast je? Laat een gratis AI-chat meedenken. Hieronder staan opdrachten die je kopieert en plakt.</p>
+  <p>Het werkt in elke AI-chat, zoals ChatGPT, Claude, Gemini of Copilot. Wat je in <a href="#les-2">je reeks</a>, <a href="#les-3">je stem</a>, je <a href="#draaibon">draaibon</a> en de <a href="#les-9">cijfercheck</a> invulde, staat er al in. Vul de rest tussen haakjes zelf aan.</p>
+  <div class="feit"><p><strong>Drie afspraken.</strong> Jij beslist, want een AI proefde je eten niet. Kijk prijzen en namen altijd zelf na. En plak geen telefoonnummers of privéberichten van anderen in een chat.</p></div>
+  <div class="vel vb">
+    <h2>Begin elk gesprek hiermee</h2>
+    <div class="mail" id="pr0" data-prompt>Je bent mijn kritische sparringpartner voor korte video’s op TikTok en Instagram. Ik film restaurants, activiteiten en andere uitstapjes.
+
+Mijn reeks: {naam|naam van je reeks}
+Voor wie: {wie|je publiek}
+Streek: {streek|je streek}
+Vaste vraag: {vraag|je vaste vraag}
+Vaste regels: {regels|je vaste regels}
+Vast einde: {einde|je vaste einde}
+Wat alleen ik doe: {eigen|je eigen element}
+Mijn uitgesproken meningen: {mening|drie dingen waar je een mening over hebt}
+Zo vertel ik het liefst: {manier|live, met je stem of met tekst}
+
+Zo werk je:
+- Antwoord in gewoon Nederlands zoals we dat in Vlaanderen spreken, zonder reclametaal.
+- Verzin nooit feiten, prijzen of ervaringen. Zet [haakjes] waar ik iets moet invullen.
+- Zeg eerst wat niet werkt en waarom. Geef dan pas een beter voorstel.
+- Gebruik mijn eigen woorden waar dat kan. Maak mij niet vlotter of vrolijker dan ik ben.
+
+Zeg alleen “klaar” als je dit begrepen hebt.</div>
+    <button type="button" class="knop klein js-only" data-kopieer="pr0">Kopieer</button>
+  </div>
+  <div class="vel vb">
+    <h2>Kies daarna wat je nodig hebt</h2>
+    <details open><summary>Interview mij, ik weet niet wat ik moet zeggen</summary>
+      <div class="mail" id="pr6" data-prompt>Interview mij over mijn laatste uitstap: [plek of activiteit].
+
+Stel één vraag per keer en wacht op mijn antwoord. Vraag door als ik iets algemeens zeg, zoals “leuk” of “lekker”. Zoek naar wat mij ergerde, wat ik verkeerd inschatte en wat ik een vriend zou vertellen. Stop na hoogstens acht vragen.
+
+Geef mij dan mijn drie sterkste zinnen terug, letterlijk zoals ik ze zei. Schrijf ze niet mooier. Zeg bij elke zin of het een begin, een wending of een oordeel is.</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr6">Kopieer</button></details>
+    <details><summary>Ik zoek ideeën voor afleveringen</summary>
+      <div class="mail" id="pr1" data-prompt>Dit zijn mijn afleveringen tot nu toe:
+{afleveringen|je lijst, of “nog geen”}
+
+Dit viel mij op bij video’s die goed lopen in mijn streek:
+{overal|wat iedereen doet} En dit doet niemand: {niemand|jouw kans}
+
+Geef mij vijftien nieuwe afleveringen die bij mijn vaste vraag passen. Minstens vijf ervan zijn goedkoop of gratis. Zet per idee in één regel: de plek of activiteit, wat er kan mislukken, en wie het naar wie doorstuurt of waarom iemand het bewaart. Zeg op het einde welke drie je als eerste zou maken en waarom.</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr1">Kopieer</button></details>
+    <details><summary>Schrijf mijn bio</summary>
+      <div class="mail" id="pr7" data-prompt>Schrijf vijf bio’s voor mijn profiel op TikTok en Instagram. TikTok laat 80 tekens toe, Instagram 150. Geef dus telkens een korte en een langere versie.
+
+Elke bio zegt wat ik maak, wat er anders aan is en waarom je zou blijven. Geen emoji op rij, geen woorden als “foodlover”, “passie” of “content”. Geef ook drie voorstellen voor mijn naamveld met zoekwoorden, zoals “Lotte | restaurants en uitstapjes Gent”. Zeg welke je zou nemen.</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr7">Kopieer</button></details>
+    <details><summary>Mijn eerste zin is te flauw</summary>
+      <div class="mail" id="pr2" data-prompt>Dit is mijn plan voor een aflevering:
+{bon|plek, eerste beeld, eerste zin, momenten en oordeel}
+
+Beoordeel mijn eerste zin: komt het onderwerp snel, is het duidelijk, gaat het over iets herkenbaars, en blijft er een vraag open? Stel mij daarna drie vragen naar concrete details: iets wat ik zag, telde of hoorde. Schrijf pas na mijn antwoord zes nieuwe eerste zinnen van hoogstens twaalf woorden. Zet bij elke zin welk beeld ik in seconde nul toon.</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr2">Kopieer</button></details>
+    <details><summary>Kijk mijn script na</summary>
+      <div class="mail" id="pr3" data-prompt>Dit is mijn script:
+[plak je script]
+
+Speel een ongeduldige kijker. Zeg per zin of je blijft kijken of doorscrolt, en waarom. Duid aan waar “en toen” staat in plaats van “maar” of “daardoor”. Schrap alles wat niets toevoegt en geef mij een versie die ik in 30 seconden kan uitspreken. Behoud mijn eigen woorden.</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr3">Kopieer</button></details>
+    <details><summary>Ik wil meer reacties</summary>
+      <div class="mail" id="pr4" data-prompt>Mijn aflevering gaat over dit:
+{bon|plek, wat er gebeurde en je oordeel}
+
+Geef mij acht vragen om mee te eindigen. Twee laten de kijker kiezen, twee nodigen uit om mij tegen te spreken, twee vragen om een aanvulling en twee gaan over herkenning. Elke vraag moet je in drie woorden kunnen beantwoorden. Zeg welke jij zou kiezen.</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr4">Kopieer</button></details>
+    <details><summary>Wat vertellen mijn cijfers?</summary>
+      <div class="mail" id="pr5" data-prompt>Dit zijn de cijfers van mijn video’s:
+{cijfers|per video: weergaven, kijkers na 3 seconden, kijktijd, doorgestuurd, bewaard, reacties, nieuwe volgers}
+
+Vergelijk mijn video’s alleen met elkaar, per platform. Zeg wat mijn sterkste en mijn zwakste punt is, en hoe zeker je daarvan bent met zo weinig video’s. Geef mij dan één ding om volgende week te veranderen. Niet meer dan één.</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr5">Kopieer</button></details>
+    <details><summary>Oefen een gesprek met een zaak</summary>
+      <div class="mail" id="pr8" data-prompt>Speel de zaakvoerder van [zaak]. Ik mail je een voorstel. Je bent vriendelijk, je hebt weinig tijd en je vraagt of het ook gratis kan. Geef korte antwoorden, één per keer. Zeg na vijf berichten waar ik te snel toegaf en wat ik beter had kunnen zeggen.
+
+Mijn mail:
+[plak je mail]</div>
+      <button type="button" class="knop klein js-only" data-kopieer="pr8">Kopieer</button></details>
+  </div>
+</section>
+
+<section class="blad" id="kijkmee">
+  <h1>Kijk mee met Ella</h1>
+  <p class="inleiding">Zo ziet het hele traject eruit bij iemand die niet meteen viraal gaat.</p>
+  <p class="bron">Ella is verzonnen, net als haar cijfers en de zaken. Ze tonen hoe je denkt en beslist, niet wat jij mag verwachten.</p>
+  <p><strong>Ella, 31, uit Mechelen.</strong> Ze post al een jaar video’s van restaurants. 410 volgers, meestal rond de 300 weergaven, bijna geen reacties.</p>
+
+  <h2>Week 1: uitzoeken wat er ontbreekt</h2>
+  <p>In haar <a href="#scan">videoscan</a> vinkt ze bij geen enkele video “er loopt iets anders dan verwacht” aan. Vijf van de zes beginnen met een gevel. Haar <a href="#kijkonderzoek">kijkonderzoek</a> leert haar dit:</p>
+  <div class="vel vb"><ul>
+    <li><strong>Overal:</strong> close-up, score op tien, “aanrader”.</li>
+    <li><strong>Niemand:</strong> gaat eten met iemand die er tegenzin in heeft.</li></ul></div>
+  <p>Haar vader Luc vindt restaurants te duur. Dat wordt haar eigen element.</p>
+  <div class="vel vb"><p style="margin:0"><strong>Reeks:</strong> “Is Luc overtuigd?”<br><strong>Vraag A:</strong> zou Luc dit zelf betalen? <strong>Vraag B:</strong> wat had Luc liever gehad?<br><strong>Regel:</strong> Luc raadt eerst de prijs. Zit hij er meer dan vijf euro naast, dan betaalt hij het dessert.<br><strong>Vast einde:</strong> duim omhoog of een zucht.</p></div>
+
+  <h2>Aflevering 1: van draaibon naar video</h2>
+  <div class="vel vb"><div class="tabel"><table class="stapel"><thead><tr><th scope="col">Tijd</th><th scope="col">Beeld</th><th scope="col">Wat je hoort</th></tr></thead><tbody>
+    <tr><th scope="row">0–3 s</th><td data-k="Beeld">Lucs hand met een briefje: “€9”</td><td data-k="Hoort">Ella: “Papa denkt dat deze ramen negen euro kost.”</td></tr>
+    <tr><th scope="row">3–8 s</th><td data-k="Beeld">De kom, damp. Tekst: “Echte prijs: €17,50”</td><td data-k="Hoort">Ella: “Hij betaalt dus al zeker het dessert.”</td></tr>
+    <tr><th scope="row">8–14 s</th><td data-k="Beeld">Luc bestudeert het ei</td><td data-k="Hoort">Luc: “Voor een ei?”</td></tr>
+    <tr><th scope="row">14–21 s</th><td data-k="Beeld">Luc zwijgt en drinkt de kom leeg</td><td data-k="Hoort">Geslurp. Ella zegt niets.</td></tr>
+    <tr><th scope="row">21–27 s</th><td data-k="Beeld">Luc buiten, handen in de zakken</td><td data-k="Hoort">Luc: “Ge moogt het niet aan mama zeggen.” Ella: “Is hij overtuigd, ja of nee?”</td></tr>
+  </tbody></table></div>
+  <p><strong>Bijschrift:</strong> Ramen in Mechelen, met een vader die negen euro al veel vindt. Plek en prijs hieronder. Is Luc overtuigd?</p></div>
+  <p>Resultaat na drie dagen: 1.240 weergaven, 14 reacties. Voor Ella is dat veel.</p>
+
+  <h2>Aflevering 2 en 3: de terugval</h2>
+  <p>Aflevering 2 haalt 280 weergaven, aflevering 3 zakt naar 190. Haar eerste reflex: “Het was toeval, ik stop ermee.” Ze legt de cijfers naast elkaar:</p>
+  <div class="tabel"><table class="cijfers"><thead><tr><th scope="col">Aflevering</th><th scope="col">Weergaven</th><th scope="col">Na 3 s</th><th scope="col">Kijktijd</th><th scope="col">Begin</th></tr></thead><tbody>
+    <tr><td>1. Ramen</td><td>1.240</td><td>52%</td><td>10 s</td><td>Lucs briefje</td></tr>
+    <tr><td>2. Tapas</td><td>280</td><td>31%</td><td>7 s</td><td>De gevel</td></tr>
+    <tr><td>3. Pizza</td><td>190</td><td>29%</td><td>6 s</td><td>Ella legt de reeks uit</td></tr>
+  </tbody></table></div>
+  <p>De kijktijd zakt, maar dat is logisch: twee op de drie mensen waren al weg voor Luc iets zei, en die trekken het gemiddelde omlaag. Ze kijkt dus eerst naar seconde 3. Daar zit het verschil: twee keer kwam Luc te laat in beeld. Ze verandert maar één ding. <strong>Elke video begint voortaan met Lucs briefje.</strong></p>
+
+  <h2>Aflevering 4 tot 7: bijsturen</h2>
+  <p>Aflevering 4 begint opnieuw met het briefje: 890 weergaven. Iemand schrijft: “Neem hem eens mee naar een sushiband.” Dat wordt aflevering 5, met die reactie in beeld. Luc houdt de bordjes bij op een servet. Die video wordt vaker doorgestuurd dan al haar vorige samen, telkens met dezelfde zin: “Dit is papa.”</p>
+  <p>Ze houdt vraag A, laat vraag B vallen en pint aflevering 1, 4 en 5 vast. Bij aflevering 6 mag Luc zelf kiezen. Aflevering 7 is een tussenstand met oude beelden: “Luc is al drie keer overtuigd. Hij ontkent alles.”</p>
+
+  <h2>Dag 30</h2>
+  <p>Van 410 naar 560 volgers. Geen virale video. Wel een reeks waar mensen naar vragen, een begin dat werkt, en een lijst met elf tips van kijkers. Ze begint aan seizoen twee. Haar eerste zaak mailt ze pas drie maanden later: lees verder in <a href="#les-10">les 10</a>.</p>
+  <div class="feit"><p><strong>Wat Ella goed deed,</strong> had niets met geluk te maken. Ze keek eerst naar anderen, maakte iets wat alleen zij kan, veranderde één ding tegelijk en nam reacties ernstig.</p></div>
+</section>
+
+<section class="blad" id="sam">
+  <h1>Kijk mee met Sam</h1>
+  <p class="inleiding">Een reeks zonder gezicht en zonder stem, van week 1 tot week 4.</p>
+  <p class="bron">Ook Sam is verzonnen, net als de zaken en de cijfers.</p>
+  <p><strong>Sam, 22, studeert in Leuven.</strong> Zit veel op TikTok, postte nooit iets. Grootste angst: dat iemand uit de aula het ziet.</p>
+  <h2>Week 1: klein beginnen</h2>
+  <p>Sam maakt een account met de naam van de reeks, <strong>tafel voor één</strong>, zet alle suggesties uit en weigert toegang tot contacten. De oefenvideo is twintig seconden koffie, met drie tekstjes. Zichtbaar voor alleen ik.</p>
+  <div class="vel vb"><p style="margin:0"><strong>Vaste vraag:</strong> kan je hier alleen zitten zonder je bekeken te voelen?<br><strong>Regels:</strong> altijd alleen, nooit langer dan een uur, hoogstens €15.<br><strong>Handtekening:</strong> altijd dezelfde blauwe mouw, tekst links boven het midden, geen muziek.<br><strong>Vast einde:</strong> een score op vijf lege stoelen.</p></div>
+  <h2>Aflevering 1, seconde per seconde</h2>
+  <div class="vel vb"><div class="tabel"><table class="stapel"><thead><tr><th scope="col">Tijd</th><th scope="col">Beeld</th><th scope="col">Tekst</th><th scope="col">Geluid</th></tr></thead><tbody>
+    <tr><th scope="row">0–4 s</th><td data-k="Beeld">Mouw schuift een tweede stoel weg</td><td data-k="Tekst">“Tafel voor één.” Klein: Leuven, €11</td><td data-k="Geluid">Stoelpoten op tegels</td></tr>
+    <tr><th scope="row">4–9 s</th><td data-k="Beeld">Twee menukaarten, één wordt weggenomen</td><td data-k="Tekst">“Ze bracht toch twee menukaarten.”</td><td data-k="Geluid">Geroezemoes</td></tr>
+    <tr><th scope="row">9–15 s</th><td data-k="Beeld">Soep, lepel, damp</td><td data-k="Tekst">“Ik deed alsof ik een bericht kreeg.”</td><td data-k="Geluid">Lepel tegen kom</td></tr>
+    <tr><th scope="row">15–21 s</th><td data-k="Beeld">Een schoteltje met een koekje</td><td data-k="Tekst">“Toen kreeg ik een koekje dat niemand anders kreeg.”</td><td data-k="Geluid">Bijna stil</td></tr>
+    <tr><th scope="row">21–27 s</th><td data-k="Beeld">Vijf getekende stoeltjes op een servet, vier ingekleurd</td><td data-k="Tekst">“4 op 5. Waar eet jij alleen?”</td><td data-k="Geluid">Potlood op papier</td></tr>
+  </tbody></table></div>
+  <p><strong>Bijschrift:</strong> Alleen eten in Leuven, met een budget van vijftien euro. Plek: @[zaak]. Waar ga jij als je geen zin hebt in gezelschap?</p></div>
+  <h2>Week 2 en 3: één trede hoger</h2>
+  <p>Sam post aflevering 1 voor iedereen: 340 weergaven, 2 reacties. Eén daarvan is “de bib, laatste tafel links”. Dat wordt aflevering 2, met die reactie in beeld. Voor de kijkerstest vraagt Sam niemand. De video blijft drie dagen liggen, en dan ziet Sam het zelf: de tekst bij seconde 9 verdwijnt voor je hem gelezen hebt. Vanaf dan blijft elke zin vier seconden staan.</p>
+  <h2>Een bekende ontdekt het</h2>
+  <p>Een studiegenoot stuurt: “Dit is toch jouw jas?” Sam antwoordt: “Klopt. Hou het nog even voor jou, dan mag jij de volgende plek kiezen.” Aflevering 3 speelt zich af op de plek die deze studiegenoot tipte.</p>
+  <h2>Dag 30</h2>
+  <p>Drie afleveringen, 74 volgers, geen gezicht. De derde video werd het vaakst bewaard: mensen maken lijstjes van plekken om alleen te zitten. Sam verandert daarom één ding voor de volgende maand: naam en prijs komen voortaan ook groot in beeld.</p>
+  <div class="feit"><p><strong>Wat Sam herkenbaar maakt,</strong> is geen gezicht. Het zijn een mouw, een plaats voor de tekst, een stilte en een vraag die veel mensen zich stellen maar niemand hardop zegt.</p></div>
+</section>
+
+<section class="blad" id="woorden">
+  <h1>Woordenlijst</h1>
+  <p class="inleiding">Vreemd woord gezien? Hier staat het in gewone taal.</p>
+  <dl class="woorden">
+    <dt>Algoritme</dt><dd>Het systeem dat per persoon kiest welke video’s die te zien krijgt.</dd>
+    <dt>Bijschrift</dt><dd>De tekst onder je video. In de montage-app betekent “bijschriften” soms ook ondertitels.</dd>
+    <dt>Cover of omslag</dt><dd>Het stilstaande beeld van je video op je profiel.</dd>
+    <dt>Collab</dt><dd>Een samenwerking, met een zaak of met een andere maker.</dd>
+    <dt>Edits en CapCut</dt><dd>Gratis apps om op je telefoon video’s te knippen en te bewerken.</dd>
+    <dt>Exporteren</dt><dd>Je afgewerkte video opslaan tussen je foto’s, zodat je hem kan posten.</dd>
+    <dt>Flop</dt><dd>Een video die veel minder bekeken wordt dan je gewone video’s.</dd>
+    <dt>Hashtag</dt><dd>Een woord met # ervoor dat zegt waarover je video gaat.</dd>
+    <dt>Hook of startzin</dt><dd>De eerste zin en het eerste beeld, waardoor iemand blijft kijken.</dd>
+    <dt>Kijkcurve</dt><dd>De lijn in je statistieken die toont hoeveel mensen er op elk moment nog kijken.</dd>
+    <dt>Montage</dt><dd>Het knippen en samenvoegen van je beelden, stem en tekst.</dd>
+    <dt>Overlay</dt><dd>Een beeld dat bovenop een ander beeld ligt, bijvoorbeeld jij klein in de hoek.</dd>
+    <dt>Overslagpercentage</dt><dd>Hoeveel procent van de kijkers binnen drie seconden doorscrolt. Lager is beter.</dd>
+    <dt>Portfolio of mediakit</dt><dd>Eén pagina die aan een zaak toont wat je maakt en wat je vraagt.</dd>
+    <dt>Proefreel</dt><dd>Een Instagram-video die eerst alleen getoond wordt aan mensen die je niet volgen.</dd>
+    <dt>Raster</dt><dd>Hulplijnen op je camerascherm om recht te filmen. Op Instagram ook: het overzicht van video’s op je profiel.</dd>
+    <dt>Reel</dt><dd>Een korte video op Instagram.</dd>
+    <dt>Peppol</dt><dd>Het netwerk waarlangs ondernemingen in België elektronische facturen sturen.</dd>
+    <dt>Samenwerker</dt><dd>Iemand die je uitnodigt bij je Reel, zodat die op jullie twee profielen verschijnt.</dd>
+    <dt>Selecteren</dt><dd>Eén keer op een filmpje in je montage-app tikken, zodat er een rand rond komt.</dd>
+    <dt>Shot</dt><dd>Eén stukje film, van starten tot stoppen.</dd>
+    <dt>Splitsen</dt><dd>Een stukje film in twee knippen.</dd>
+    <dt>Sjabloon</dt><dd>Een voorbeeld dat je als onderlegger gebruikt.</dd>
+    <dt>Story</dt><dd>Een bericht dat na 24 uur verdwijnt.</dd>
+    <dt>Tijdlijn</dt><dd>De strook in je montage-app waar je beelden na elkaar liggen.</dd>
+    <dt>UGC</dt><dd>Filmpjes die jij maakt en die een zaak op haar eigen kanaal zet.</dd>
+    <dt>Uitschieter</dt><dd>Een video die veel beter loopt dan normaal voor dat account.</dd>
+    <dt>Voice-over of spraak</dt><dd>Je stem, die je achteraf onder je beelden zet.</dd>
+    <dt>Watermerk</dt><dd>Het logo van een app dat in je video staat.</dd>
+    <dt>1080p en 4K</dt><dd>Hoe scherp je video is. 1080p is goed genoeg. 4K is scherper maar neemt veel meer plaats in.</dd>
+    <dt>9:16</dt><dd>De vorm van een staand telefoonscherm.</dd>
+  </dl>
+</section>
+
+<section class="blad js-only" id="werkboek">
+  <h1>Mijn werkboek</h1>
+  <p class="inleiding">Alles wat je in de cursus invulde, op één plek.</p>
+  <div class="knoppen"><button type="button" class="knop" id="wb-print">Print of bewaar als pdf</button><button type="button" class="knop licht" id="wb-kopie">Kopieer als tekst</button></div>
+  <div id="wb"></div>
+</section>
+
+<section class="blad" id="bronnen">
+  <h1>Bronnen en extra’s</h1>
+  <p class="inleiding">Deze cursus is bijgewerkt in december 2026. Platforms veranderen vaak: kijk regels en knoppen na als je dit later leest.</p>
+  <h2>Hoe zeker is wat hier staat?</h2>
+  <ul>
+    <li><strong>Stevig:</strong> wat TikTok en Instagram zelf zeggen over hun aanbevelingen, en de Belgische regels.</li>
+    <li><strong>Een aanwijzing:</strong> cijfers van Buffer en Socialinsider. Dat zijn grote analyses, maar ze tonen een verband, geen oorzaak, en vaak gaat het om merken.</li>
+    <li><strong>Ons advies:</strong> de opbouw van het plan, de reeksen, de startzinnen, de scripts, de voorbeelden en de vuistregels bij een flop. Ella en Sam zijn verzonnen. Test ze op je eigen account.</li>
+  </ul>
+  <p>De bronnen staan per les onderaan, bij “Bronnen bij deze les”.</p>
+  <h2>Meer kijken en luisteren</h2>
+  <p>Niet nodig om de cursus af te maken. Alles is gratis. De meeste makers verkopen ook iets: neem de tips mee en laat de aanbieding liggen.</p>
+  <ul class="videos">
+    <li><a href="https://www.youtube.com/watch?v=IAoYtPntmiE" target="_blank" rel="noopener">Authenticiteit als groeistrategie</a><p>Content creator Wissam over dicht bij jezelf blijven.</p><p class="meta">BrandBabes-podcast, Nederlands, 61 min</p></li>
+    <li><a href="https://www.youtube.com/watch?v=DU5LYUSmCXc" target="_blank" rel="noopener">Hoe maak je Instagram Reels in 2026?</a><p>Alle knoppen van Reels.</p><p class="meta">Dieuwke, Nederlands, 18 min</p></li>
+    <li><a href="https://www.youtube.com/watch?v=CiwUx476Guw" target="_blank" rel="noopener">Voice over and mini vlog Reels</a><p>Brede, halve en close shots, met je stem eronder.</p><p class="meta">Vanessa Lau, Engels, 22 min</p></li>
+    <li><a href="https://www.youtube.com/watch?v=KU_ymPiHUJ8" target="_blank" rel="noopener">How to start a food review channel</a><p>Een voormalige restauranthouder over eerlijk blijven.</p><p class="meta">The Ken Walker Show, Engels, 11 min</p></li>
+    <li><a href="https://www.youtube.com/watch?v=As7abwNhG7Y" target="_blank" rel="noopener">Shorts genius shares everything she knows</a><p>Dieper over eerste beelden en kijkcurves.</p><p class="meta">Jay Clouse met Jenny Hoyos, Engels, 38 min</p></li>
+    <li><a href="https://www.youtube.com/watch?v=TKDWEXIgQYk" target="_blank" rel="noopener">You’re gonna get brand deals in 2026</a><p>Drie merken kiezen en er eerst gratis over posten.</p><p class="meta">Katie Steckly, Engels, 16 min</p></li>
+    <li><a href="https://www.tiktok.com/creator-academy/" target="_blank" rel="noopener">TikTok Creator Academy</a> en <a href="https://creators.instagram.com/" target="_blank" rel="noopener">Instagram for Creators</a><p>Gratis lessen van de platforms zelf.</p></li>
+  </ul>
+  <h2>Verder lezen over onderzoek</h2>
+  <ul>
+    <li><a href="https://journals.sagepub.com/doi/10.1509/jmr.10.0353" target="_blank" rel="noopener">Berger en Milkman (2012)</a>: mensen delen vooral wat hen opwindt of verwondert, wat nuttig is en wat verrast.</li>
+    <li><a href="https://buffer.com/resources/creator-growth-playbook/" target="_blank" rel="noopener">Buffer (2026)</a>: 3 tot 5 posts per week op Instagram, 2 tot 5 op TikTok, en vooral volhouden.</li>
+  </ul>
+  <h2>Onafhankelijk</h2>
+  <p>Deze cursus is niet verbonden aan TikTok, Instagram of een van de genoemde makers, en verdient niets aan de links. De tekst is gemaakt met hulp van AI en nagekeken aan de hand van de bronnen.</p>
+</section>
